@@ -14998,7 +14998,7 @@
     "injuryData": true,
     "snapData": true,
     "waiverIntel": {
-      "generated": "2026-11-28T21:59:47.638Z",
+      "generated": "2026-11-29T02:55:16.812Z",
       "week": 12,
       "teams": [
         {
@@ -15023,46 +15023,46 @@
               "player": "Deshaun Watson",
               "pos": "QB",
               "nfl": "CLE",
-              "score": 6.419757893012589,
+              "score": 5.929585425211922,
               "lo": 9,
               "hi": 18,
-              "reason": "needs QB · 375224 adds (48h)"
+              "reason": "needs QB · 340320 adds (48h)"
             },
             {
               "player": "Geno Smith",
               "pos": "QB",
               "nfl": "NYJ",
-              "score": 5.174957930453504,
+              "score": 4.981131647069547,
               "lo": 8,
               "hi": 17,
-              "reason": "needs QB · 212656 adds (48h)"
-            },
-            {
-              "player": "Fernando Mendoza",
-              "pos": "QB",
-              "nfl": "LV",
-              "score": 4.597776565732204,
-              "lo": 8,
-              "hi": 15,
-              "reason": "needs QB · 95672 adds (48h)"
+              "reason": "needs QB · 200584 adds (48h)"
             },
             {
               "player": "Tyler Shough",
               "pos": "QB",
               "nfl": "NO",
-              "score": 4.5123778288950245,
+              "score": 4.459496664843678,
               "lo": 8,
               "hi": 15,
-              "reason": "needs QB · 74576 adds (48h)"
+              "reason": "needs QB · 71728 adds (48h)"
             },
             {
-              "player": "Sam Darnold",
+              "player": "Fernando Mendoza",
               "pos": "QB",
-              "nfl": "SEA",
-              "score": 4.191108116254036,
+              "nfl": "LV",
+              "score": 4.4528799963540235,
               "lo": 8,
               "hi": 15,
-              "reason": "needs QB · 49059 adds (48h)"
+              "reason": "needs QB · 84944 adds (48h)"
+            },
+            {
+              "player": "Jared Verse",
+              "pos": "DL",
+              "nfl": "CLE",
+              "score": 4.1712,
+              "lo": 7,
+              "hi": 14,
+              "reason": "needs DL"
             }
           ]
         },
@@ -15088,10 +15088,10 @@
               "player": "Deshaun Watson",
               "pos": "QB",
               "nfl": "CLE",
-              "score": 6.620181618671495,
-              "lo": 6,
-              "hi": 11,
-              "reason": "needs QB · 375224 adds (48h)"
+              "score": 6.114706051618604,
+              "lo": 5,
+              "hi": 10,
+              "reason": "needs QB · 340320 adds (48h)"
             },
             {
               "player": "Jared Verse",
@@ -15106,28 +15106,28 @@
               "player": "Brian Thomas Jr.",
               "pos": "WR",
               "nfl": "JAX",
-              "score": 5.594525021610528,
+              "score": 5.62546812536859,
               "lo": 6,
               "hi": 13,
-              "reason": "needs WR · 456685 adds (48h)"
+              "reason": "needs WR · 473480 adds (48h)"
             },
             {
               "player": "Geno Smith",
               "pos": "QB",
               "nfl": "NYJ",
-              "score": 5.336519217628911,
+              "score": 5.136641711364928,
               "lo": 5,
               "hi": 10,
-              "reason": "needs QB · 212656 adds (48h)"
+              "reason": "needs QB · 200584 adds (48h)"
             },
             {
-              "player": "Fernando Mendoza",
+              "player": "Tyler Shough",
               "pos": "QB",
-              "nfl": "LV",
-              "score": 4.7413183510157655,
+              "nfl": "NO",
+              "score": 4.598721375654698,
               "lo": 5,
               "hi": 10,
-              "reason": "needs QB · 95672 adds (48h)"
+              "reason": "needs QB · 71728 adds (48h)"
             }
           ]
         },
@@ -15153,10 +15153,10 @@
               "player": "Brenton Strange",
               "pos": "TE",
               "nfl": "JAX",
-              "score": 4.99261354300245,
+              "score": 4.924732578616354,
               "lo": 4,
               "hi": 9,
-              "reason": "needs TE · 129447 adds (48h)"
+              "reason": "needs TE · 126684 adds (48h)"
             },
             {
               "player": "Jared Verse",
@@ -15171,28 +15171,28 @@
               "player": "Kyle Pitts Sr.",
               "pos": "TE",
               "nfl": "ATL",
-              "score": 4.316733073222986,
+              "score": 4.244952048734542,
               "lo": 4,
               "hi": 9,
-              "reason": "needs TE · 45164 adds (48h)"
+              "reason": "needs TE · 39774 adds (48h)"
             },
             {
               "player": "Sam Roush",
               "pos": "TE",
               "nfl": "CHI",
-              "score": 4.093919366832551,
+              "score": 3.9081329160716636,
               "lo": 4,
               "hi": 9,
-              "reason": "needs TE · 366856 adds (48h)"
+              "reason": "needs TE · 359632 adds (48h)"
             },
             {
               "player": "Hunter Henry",
               "pos": "TE",
               "nfl": "NE",
-              "score": 3.9098224452036634,
+              "score": 3.8926482629963846,
               "lo": 4,
-              "hi": 9,
-              "reason": "needs TE · 24726 adds (48h)"
+              "hi": 8,
+              "reason": "needs TE · 23811 adds (48h)"
             }
           ]
         },
@@ -15218,46 +15218,46 @@
               "player": "Deshaun Watson",
               "pos": "QB",
               "nfl": "CLE",
-              "score": 7.074671039295097,
+              "score": 6.5344935092384535,
               "lo": 2,
               "hi": 5,
-              "reason": "needs QB · 375224 adds (48h)"
+              "reason": "needs QB · 340320 adds (48h)"
             },
             {
               "player": "Geno Smith",
               "pos": "QB",
               "nfl": "NYJ",
-              "score": 5.702882509011482,
+              "score": 5.48928299068647,
               "lo": 2,
               "hi": 5,
-              "reason": "needs QB · 212656 adds (48h)"
-            },
-            {
-              "player": "Fernando Mendoza",
-              "pos": "QB",
-              "nfl": "LV",
-              "score": 5.066819848477348,
-              "lo": 2,
-              "hi": 5,
-              "reason": "needs QB · 95672 adds (48h)"
+              "reason": "needs QB · 200584 adds (48h)"
             },
             {
               "player": "Tyler Shough",
               "pos": "QB",
               "nfl": "NO",
-              "score": 4.972709138951687,
+              "score": 4.914433290224514,
               "lo": 1,
               "hi": 4,
-              "reason": "needs QB · 74576 adds (48h)"
+              "reason": "needs QB · 71728 adds (48h)"
+            },
+            {
+              "player": "Fernando Mendoza",
+              "pos": "QB",
+              "nfl": "LV",
+              "score": 4.9071416207066765,
+              "lo": 1,
+              "hi": 4,
+              "reason": "needs QB · 84944 adds (48h)"
             },
             {
               "player": "Sam Darnold",
               "pos": "QB",
               "nfl": "SEA",
-              "score": 4.61866501926647,
+              "score": 4.575377739732813,
               "lo": 1,
               "hi": 4,
-              "reason": "needs QB · 49059 adds (48h)"
+              "reason": "needs QB · 46773 adds (48h)"
             }
           ]
         },
@@ -15283,37 +15283,28 @@
               "player": "Brian Thomas Jr.",
               "pos": "WR",
               "nfl": "JAX",
-              "score": 6.606311624883648,
+              "score": 6.642850881617194,
               "lo": 13,
               "hi": 24,
-              "reason": "needs WR · 456685 adds (48h)"
+              "reason": "needs WR · 473480 adds (48h)"
             },
             {
               "player": "Brenton Strange",
               "pos": "TE",
               "nfl": "JAX",
-              "score": 4.969348801422755,
+              "score": 4.901784150943397,
               "lo": 10,
               "hi": 19,
-              "reason": "needs TE · 129447 adds (48h)"
-            },
-            {
-              "player": "Deshaun Watson",
-              "pos": "QB",
-              "nfl": "CLE",
-              "score": 4.297745869799224,
-              "lo": 11,
-              "hi": 21,
-              "reason": "needs QB · 375224 adds (48h)"
+              "reason": "needs TE · 126684 adds (48h)"
             },
             {
               "player": "Kyle Pitts Sr.",
               "pos": "TE",
               "nfl": "ATL",
-              "score": 4.296617821250838,
+              "score": 4.22517128429496,
               "lo": 9,
               "hi": 18,
-              "reason": "needs TE · 45164 adds (48h)"
+              "reason": "needs TE · 39774 adds (48h)"
             },
             {
               "player": "Jared Verse",
@@ -15323,6 +15314,15 @@
               "lo": 8,
               "hi": 17,
               "reason": "needs DL"
+            },
+            {
+              "player": "Deshaun Watson",
+              "pos": "QB",
+              "nfl": "CLE",
+              "score": 3.9695969373803663,
+              "lo": 11,
+              "hi": 21,
+              "reason": "needs QB · 340320 adds (48h)"
             }
           ]
         },
@@ -15348,46 +15348,46 @@
               "player": "Deshaun Watson",
               "pos": "QB",
               "nfl": "CLE",
-              "score": 7.364153438806765,
+              "score": 6.8018728474636605,
               "lo": 6,
               "hi": 11,
-              "reason": "needs QB · 375224 adds (48h)"
+              "reason": "needs QB · 340320 adds (48h)"
             },
             {
               "player": "Geno Smith",
               "pos": "QB",
               "nfl": "NYJ",
-              "score": 5.936233869614991,
+              "score": 5.713894255707328,
               "lo": 5,
               "hi": 10,
-              "reason": "needs QB · 212656 adds (48h)"
-            },
-            {
-              "player": "Fernando Mendoza",
-              "pos": "QB",
-              "nfl": "LV",
-              "score": 5.274144706337694,
-              "lo": 5,
-              "hi": 10,
-              "reason": "needs QB · 95672 adds (48h)"
+              "reason": "needs QB · 200584 adds (48h)"
             },
             {
               "player": "Tyler Shough",
               "pos": "QB",
               "nfl": "NO",
-              "score": 5.176183161365138,
+              "score": 5.115522773140733,
               "lo": 5,
               "hi": 10,
-              "reason": "needs QB · 74576 adds (48h)"
+              "reason": "needs QB · 71728 adds (48h)"
+            },
+            {
+              "player": "Fernando Mendoza",
+              "pos": "QB",
+              "nfl": "LV",
+              "score": 5.107932742048663,
+              "lo": 5,
+              "hi": 10,
+              "reason": "needs QB · 84944 adds (48h)"
             },
             {
               "player": "Brian Thomas Jr.",
               "pos": "WR",
               "nfl": "JAX",
-              "score": 4.817789696468594,
+              "score": 4.844436706873677,
               "lo": 6,
               "hi": 13,
-              "reason": "needs WR · 456685 adds (48h)"
+              "reason": "needs WR · 473480 adds (48h)"
             }
           ]
         },
@@ -15401,7 +15401,7 @@
           "needs": {
             "QB": 1.66,
             "RB": 0.81,
-            "WR": 3,
+            "WR": 1.5,
             "TE": 1.5,
             "K": 2.34,
             "DL": 3,
@@ -15413,46 +15413,46 @@
               "player": "Brian Thomas Jr.",
               "pos": "WR",
               "nfl": "JAX",
-              "score": 11.727180399201739,
+              "score": 6.432023446428697,
               "lo": 1,
               "hi": 4,
-              "reason": "needs WR · 456685 adds (48h)"
+              "reason": "needs WR · 473480 adds (48h)"
             },
             {
-              "player": "Chimere Dike",
-              "pos": "WR",
-              "nfl": "TEN",
-              "score": 5.717145562351721,
+              "player": "Deshaun Watson",
+              "pos": "QB",
+              "nfl": "CLE",
+              "score": 4.488698075345491,
               "lo": 1,
-              "hi": 2,
-              "reason": "needs WR · 114273 adds (48h)"
+              "hi": 4,
+              "reason": "needs QB · 340320 adds (48h)"
             },
             {
-              "player": "Makai Lemon",
-              "pos": "WR",
-              "nfl": "PHI",
-              "score": 5.220714227667155,
+              "player": "Jared Verse",
+              "pos": "DL",
+              "nfl": "CLE",
+              "score": 4.1712,
               "lo": 1,
               "hi": 2,
-              "reason": "needs WR · 25568 adds (48h)"
+              "reason": "needs DL"
             },
             {
-              "player": "Josh Cameron",
-              "pos": "WR",
-              "nfl": "JAX",
-              "score": 5.179168547712565,
+              "player": "Cameron Dicker",
+              "pos": "K",
+              "nfl": "LAC",
+              "score": 3.7769599999999994,
               "lo": 1,
               "hi": 2,
-              "reason": "needs WR · 350314 adds (48h)"
+              "reason": "needs K"
             },
             {
-              "player": "Courtland Sutton",
-              "pos": "WR",
-              "nfl": "DEN",
-              "score": 5.003815384615384,
+              "player": "Geno Smith",
+              "pos": "QB",
+              "nfl": "NYJ",
+              "score": 3.7707182600281866,
               "lo": 1,
               "hi": 2,
-              "reason": "needs WR"
+              "reason": "needs QB · 200584 adds (48h)"
             }
           ]
         },
@@ -15478,10 +15478,10 @@
               "player": "Dylan Sampson",
               "pos": "RB",
               "nfl": "CLE",
-              "score": 5.211543326937178,
+              "score": 5.120701578910056,
               "lo": 5,
               "hi": 10,
-              "reason": "needs RB · 50970 adds (48h)"
+              "reason": "needs RB · 46025 adds (48h)"
             },
             {
               "player": "Rico Dowdle",
@@ -15511,13 +15511,13 @@
               "reason": "needs RB"
             },
             {
-              "player": "Justice Hill",
+              "player": "Alvin Kamara",
               "pos": "RB",
-              "nfl": "BAL",
-              "score": 4.664376905196486,
+              "nfl": "NO",
+              "score": 4.553466666666666,
               "lo": 5,
               "hi": 10,
-              "reason": "needs RB · 72252 adds (48h)"
+              "reason": "needs RB"
             }
           ]
         }
@@ -15527,7 +15527,7 @@
           "player": "Deshaun Watson",
           "pos": "QB",
           "nfl": "CLE",
-          "adds": 375224,
+          "adds": 340320,
           "by": [
             {
               "team": "Ethan",
@@ -15535,19 +15535,19 @@
             },
             {
               "team": "Aron",
-              "hi": 11
+              "hi": 10
             },
             {
               "team": "James",
               "hi": 5
             },
             {
-              "team": "Zak",
-              "hi": 21
-            },
-            {
               "team": "Jamie",
               "hi": 11
+            },
+            {
+              "team": "Nathan",
+              "hi": 4
             }
           ]
         },
@@ -15555,7 +15555,7 @@
           "player": "Brian Thomas Jr.",
           "pos": "WR",
           "nfl": "JAX",
-          "adds": 456685,
+          "adds": 473480,
           "by": [
             {
               "team": "Aron",
@@ -15575,7 +15575,7 @@
           "player": "Geno Smith",
           "pos": "QB",
           "nfl": "NYJ",
-          "adds": 212656,
+          "adds": 200584,
           "by": [
             {
               "team": "Ethan",
@@ -15592,10 +15592,10 @@
           ]
         },
         {
-          "player": "Fernando Mendoza",
+          "player": "Tyler Shough",
           "pos": "QB",
-          "nfl": "LV",
-          "adds": 95672,
+          "nfl": "NO",
+          "adds": 71728,
           "by": [
             {
               "team": "Ethan",
@@ -15603,27 +15603,11 @@
             },
             {
               "team": "James",
-              "hi": 5
+              "hi": 4
             },
             {
               "team": "Jamie",
               "hi": 10
-            }
-          ]
-        },
-        {
-          "player": "Brenton Strange",
-          "pos": "TE",
-          "nfl": "JAX",
-          "adds": 129447,
-          "by": [
-            {
-              "team": "Lance",
-              "hi": 9
-            },
-            {
-              "team": "Zak",
-              "hi": 19
             }
           ]
         },
@@ -15640,15 +15624,7 @@
             {
               "team": "Lance",
               "hi": 8
-            }
-          ]
-        },
-        {
-          "player": "Chimere Dike",
-          "pos": "WR",
-          "nfl": "TEN",
-          "adds": 114273,
-          "by": [
+            },
             {
               "team": "Nathan",
               "hi": 2
@@ -15656,10 +15632,42 @@
           ]
         },
         {
+          "player": "Brenton Strange",
+          "pos": "TE",
+          "nfl": "JAX",
+          "adds": 126684,
+          "by": [
+            {
+              "team": "Lance",
+              "hi": 9
+            },
+            {
+              "team": "Zak",
+              "hi": 19
+            }
+          ]
+        },
+        {
+          "player": "Kyle Pitts Sr.",
+          "pos": "TE",
+          "nfl": "ATL",
+          "adds": 39774,
+          "by": [
+            {
+              "team": "Lance",
+              "hi": 9
+            },
+            {
+              "team": "Zak",
+              "hi": 18
+            }
+          ]
+        },
+        {
           "player": "Dylan Sampson",
           "pos": "RB",
           "nfl": "CLE",
-          "adds": 50970,
+          "adds": 46025,
           "by": [
             {
               "team": "Ben",
@@ -15668,26 +15676,26 @@
           ]
         },
         {
-          "player": "Kyle Pitts Sr.",
-          "pos": "TE",
-          "nfl": "ATL",
-          "adds": 45164,
+          "player": "J.K. Dobbins",
+          "pos": "RB",
+          "nfl": "DEN",
+          "adds": 0,
           "by": [
             {
-              "team": "Lance",
-              "hi": 9
+              "team": "Ben",
+              "hi": 10
             }
           ]
         },
         {
-          "player": "Makai Lemon",
-          "pos": "WR",
-          "nfl": "PHI",
-          "adds": 25568,
+          "player": "Rico Dowdle",
+          "pos": "RB",
+          "nfl": "PIT",
+          "adds": 0,
           "by": [
             {
-              "team": "Nathan",
-              "hi": 2
+              "team": "Ben",
+              "hi": 10
             }
           ]
         }
@@ -15699,16 +15707,17 @@
           "rivals": [
             "Ethan",
             "James",
-            "Zak",
-            "Jamie"
+            "Jamie",
+            "Nathan"
           ],
-          "beat": 22
+          "beat": 19
         },
         {
           "player": "Jared Verse",
           "pos": "DL",
           "rivals": [
-            "Lance"
+            "Lance",
+            "Nathan"
           ],
           "beat": 9
         },
@@ -15732,7 +15741,7 @@
           "beat": 18
         },
         {
-          "player": "Fernando Mendoza",
+          "player": "Tyler Shough",
           "pos": "QB",
           "rivals": [
             "Ethan",
