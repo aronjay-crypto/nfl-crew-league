@@ -2454,7 +2454,7 @@
         "lowScore": "Jamie, 62.82",
         "highPlayer": "Lance, Jahmyr Gibbs, 45.2",
         "lowPlayer": "Zak, Saquon Barkley, 0.7",
-        "waiver": "-",
+        "waiver": "Nathan, Cam Ward, 2",
         "worstManager": "Jamie, 62.82, 126.82",
         "bestManager": "Nathan, 100.20, 105.16"
       },
@@ -16116,13 +16116,13 @@
     "injuryData": true,
     "snapData": true,
     "waiverIntel": {
-      "generated": "2026-12-01T13:45:13.118Z",
+      "generated": "2026-12-02T12:10:49.838Z",
       "week": 13,
       "teams": [
         {
           "name": "Ethan",
           "remaining": 55,
-          "priority": 5,
+          "priority": 4,
           "avgBid": 11.3,
           "maxBid": 30,
           "claims": 4,
@@ -16141,19 +16141,10 @@
               "player": "Shedeur Sanders",
               "pos": "QB",
               "nfl": "CLE",
-              "score": 5.343790446587637,
-              "lo": 11,
-              "hi": 21,
-              "reason": "needs QB · 491704 adds (48h)"
-            },
-            {
-              "player": "Sam Darnold",
-              "pos": "QB",
-              "nfl": "SEA",
-              "score": 4.272072542490096,
-              "lo": 9,
-              "hi": 18,
-              "reason": "needs QB · 176007 adds (48h)"
+              "score": 4.6137907022288545,
+              "lo": 10,
+              "hi": 19,
+              "reason": "needs QB · 1198800 adds (48h)"
             },
             {
               "player": "Jared Verse",
@@ -16161,8 +16152,17 @@
               "nfl": "CLE",
               "score": 4.18,
               "lo": 8,
-              "hi": 15,
+              "hi": 17,
               "reason": "needs DL"
+            },
+            {
+              "player": "Sam Darnold",
+              "pos": "QB",
+              "nfl": "SEA",
+              "score": 4.147070031707545,
+              "lo": 9,
+              "hi": 18,
+              "reason": "needs QB · 501291 adds (48h)"
             },
             {
               "player": "Bo Nix",
@@ -16174,10 +16174,10 @@
               "reason": "needs QB"
             },
             {
-              "player": "Jared Goff",
+              "player": "Matthew Stafford",
               "pos": "QB",
-              "nfl": "DET",
-              "score": 3.3894000000000006,
+              "nfl": "LAR",
+              "score": 3.3705000000000003,
               "lo": 8,
               "hi": 17,
               "reason": "needs QB"
@@ -16187,72 +16187,72 @@
         {
           "name": "Aron",
           "remaining": 28,
-          "priority": 3,
-          "avgBid": 6.5,
+          "priority": 8,
+          "avgBid": 5.7,
           "maxBid": 25,
-          "claims": 13,
+          "claims": 15,
           "needs": {
-            "QB": 1.81,
+            "QB": 0.31,
             "RB": 0.39,
-            "WR": 3,
-            "TE": 0,
-            "K": 1.65,
+            "WR": 0,
+            "TE": 1.5,
+            "K": 0.15,
             "DL": 3.86,
             "LB": 1.5,
             "DB": 1.5
           },
           "targets": [
             {
-              "player": "Malachi Fields",
-              "pos": "WR",
-              "nfl": "NYG",
-              "score": 9.069843060689564,
-              "lo": 6,
-              "hi": 13,
-              "reason": "needs WR · 543255 adds (48h)"
-            },
-            {
-              "player": "Jerry Jeudy",
-              "pos": "WR",
+              "player": "Jared Verse",
+              "pos": "DL",
               "nfl": "CLE",
-              "score": 7.570441807127334,
+              "score": 5.444977777777778,
+              "lo": 4,
+              "hi": 9,
+              "reason": "needs DL"
+            },
+            {
+              "player": "Sam Roush",
+              "pos": "TE",
+              "nfl": "CHI",
+              "score": 4.752000000000001,
               "lo": 6,
               "hi": 11,
-              "reason": "needs WR · 342774 adds (48h)"
+              "reason": "needs TE · 3002440 adds (48h)"
             },
             {
-              "player": "Marvin Harrison Jr.",
-              "pos": "WR",
-              "nfl": "HOU",
-              "score": 6.220645301826286,
-              "lo": 6,
-              "hi": 11,
-              "reason": "needs WR · 110468 adds (48h)"
-            },
-            {
-              "player": "Makai Lemon",
-              "pos": "WR",
-              "nfl": "PHI",
-              "score": 6.10623675030384,
+              "player": "Kyle Pitts Sr.",
+              "pos": "TE",
+              "nfl": "ATL",
+              "score": 3.409602715657932,
               "lo": 5,
               "hi": 10,
-              "reason": "needs WR · 117032 adds (48h)"
+              "reason": "needs TE · 376166 adds (48h)"
             },
             {
-              "player": "Brian Thomas Jr.",
-              "pos": "WR",
-              "nfl": "JAX",
-              "score": 5.870766388334999,
-              "lo": 5,
-              "hi": 10,
-              "reason": "needs WR · 75655 adds (48h)"
+              "player": "AJ Barner",
+              "pos": "TE",
+              "nfl": "SEA",
+              "score": 3.1639172342494777,
+              "lo": 4,
+              "hi": 9,
+              "reason": "needs TE · 417762 adds (48h)"
+            },
+            {
+              "player": "Dalton Kincaid",
+              "pos": "TE",
+              "nfl": "BUF",
+              "score": 2.861801115359508,
+              "lo": 4,
+              "hi": 9,
+              "reason": "needs TE · 76755 adds (48h)"
             }
           ]
         },
         {
           "name": "Lance",
           "remaining": 19,
-          "priority": 4,
+          "priority": 3,
           "avgBid": 5.8,
           "maxBid": 37,
           "claims": 14,
@@ -16274,7 +16274,7 @@
               "score": 4.474285714285715,
               "lo": 6,
               "hi": 11,
-              "reason": "needs TE · 931217 adds (48h)"
+              "reason": "needs TE · 3002440 adds (48h)"
             },
             {
               "player": "Jared Verse",
@@ -16286,22 +16286,22 @@
               "reason": "needs DL"
             },
             {
-              "player": "Darren Waller",
-              "pos": "TE",
-              "nfl": "CAR",
-              "score": 3.6812049948769046,
-              "lo": 5,
-              "hi": 10,
-              "reason": "needs TE · 512658 adds (48h)"
+              "player": "Jason Myers",
+              "pos": "K",
+              "nfl": "SEA",
+              "score": 3.2902965820180543,
+              "lo": 4,
+              "hi": 9,
+              "reason": "needs K · 111955 adds (48h)"
             },
             {
               "player": "Kyle Pitts Sr.",
               "pos": "TE",
               "nfl": "ATL",
-              "score": 3.1671541224011164,
+              "score": 3.2103402192883124,
               "lo": 5,
               "hi": 10,
-              "reason": "needs TE · 107681 adds (48h)"
+              "reason": "needs TE · 376166 adds (48h)"
             },
             {
               "player": "Cameron Dicker",
@@ -16316,14 +16316,14 @@
         },
         {
           "name": "James",
-          "remaining": 43,
-          "priority": 8,
-          "avgBid": 2.5,
+          "remaining": 42,
+          "priority": 7,
+          "avgBid": 2.3,
           "maxBid": 23,
-          "claims": 23,
+          "claims": 25,
           "needs": {
-            "QB": 2.99,
-            "RB": 0.75,
+            "QB": 0.74,
+            "RB": 0,
             "WR": 0.8,
             "TE": 1.3,
             "K": 1.5,
@@ -16333,49 +16333,49 @@
           },
           "targets": [
             {
-              "player": "Shedeur Sanders",
-              "pos": "QB",
+              "player": "Jared Verse",
+              "pos": "DL",
               "nfl": "CLE",
-              "score": 7.6034995790738105,
-              "lo": 2,
-              "hi": 5,
-              "reason": "needs QB · 491704 adds (48h)"
+              "score": 4.18,
+              "lo": 1,
+              "hi": 4,
+              "reason": "needs DL"
             },
             {
-              "player": "Sam Darnold",
-              "pos": "QB",
-              "nfl": "SEA",
-              "score": 6.078588242422302,
+              "player": "Sam Roush",
+              "pos": "TE",
+              "nfl": "CHI",
+              "score": 4.070400000000001,
               "lo": 2,
               "hi": 5,
-              "reason": "needs QB · 176007 adds (48h)"
+              "reason": "needs TE · 3002440 adds (48h)"
             },
             {
-              "player": "Bo Nix",
-              "pos": "QB",
-              "nfl": "DEN",
-              "score": 4.975052173913044,
-              "lo": 2,
-              "hi": 5,
-              "reason": "needs QB"
+              "player": "Caleb Downs",
+              "pos": "DB",
+              "nfl": "DAL",
+              "score": 3.8359552000000003,
+              "lo": 1,
+              "hi": 4,
+              "reason": "needs DB"
             },
             {
-              "player": "Jared Goff",
-              "pos": "QB",
-              "nfl": "DET",
-              "score": 4.822663188405798,
+              "player": "Kyle Pitts Sr.",
+              "pos": "TE",
+              "nfl": "ATL",
+              "score": 2.9205485887655818,
               "lo": 2,
               "hi": 5,
-              "reason": "needs QB"
+              "reason": "needs TE · 376166 adds (48h)"
             },
             {
-              "player": "Matthew Stafford",
-              "pos": "QB",
-              "nfl": "LAR",
-              "score": 4.795771014492753,
+              "player": "Malachi Fields",
+              "pos": "WR",
+              "nfl": "NYG",
+              "score": 2.80020857990168,
               "lo": 2,
               "hi": 5,
-              "reason": "needs QB"
+              "reason": "1462465 adds (48h)"
             }
           ]
         },
@@ -16389,7 +16389,7 @@
           "needs": {
             "QB": 1.5,
             "RB": 0,
-            "WR": 1.5,
+            "WR": 0.75,
             "TE": 1.79,
             "K": 1.5,
             "DL": 3,
@@ -16404,16 +16404,7 @@
               "score": 5.016,
               "lo": 13,
               "hi": 24,
-              "reason": "needs TE · 931217 adds (48h)"
-            },
-            {
-              "player": "Malachi Fields",
-              "pos": "WR",
-              "nfl": "NYG",
-              "score": 4.878950060233008,
-              "lo": 13,
-              "hi": 24,
-              "reason": "needs WR · 543255 adds (48h)"
+              "reason": "needs TE · 3002440 adds (48h)"
             },
             {
               "player": "Jared Verse",
@@ -16425,36 +16416,45 @@
               "reason": "needs DL"
             },
             {
-              "player": "Darren Waller",
+              "player": "Kyle Pitts Sr.",
               "pos": "TE",
-              "nfl": "CAR",
-              "score": 4.126898779697249,
+              "nfl": "ATL",
+              "score": 3.599025088750038,
               "lo": 11,
-              "hi": 22,
-              "reason": "needs TE · 512658 adds (48h)"
+              "hi": 21,
+              "reason": "needs TE · 376166 adds (48h)"
             },
             {
-              "player": "Jerry Jeudy",
-              "pos": "WR",
+              "player": "Shedeur Sanders",
+              "pos": "QB",
               "nfl": "CLE",
-              "score": 4.072375592799531,
+              "score": 3.51526910646008,
               "lo": 11,
               "hi": 22,
-              "reason": "needs WR · 342774 adds (48h)"
+              "reason": "needs QB · 1198800 adds (48h)"
+            },
+            {
+              "player": "AJ Barner",
+              "pos": "TE",
+              "nfl": "SEA",
+              "score": 3.3396904139300037,
+              "lo": 11,
+              "hi": 21,
+              "reason": "needs TE · 417762 adds (48h)"
             }
           ]
         },
         {
           "name": "Jamie",
           "remaining": 40,
-          "priority": 6,
+          "priority": 5,
           "avgBid": 6.7,
           "maxBid": 16,
           "claims": 7,
           "needs": {
             "QB": 2.11,
             "RB": 0.28,
-            "WR": 1.48,
+            "WR": 0.73,
             "TE": 3.2,
             "K": 2.07,
             "DL": 3,
@@ -16469,57 +16469,57 @@
               "score": 8.4,
               "lo": 6,
               "hi": 13,
-              "reason": "needs TE · 931217 adds (48h)"
-            },
-            {
-              "player": "Darren Waller",
-              "pos": "TE",
-              "nfl": "CAR",
-              "score": 6.911074511454723,
-              "lo": 6,
-              "hi": 11,
-              "reason": "needs TE · 512658 adds (48h)"
-            },
-            {
-              "player": "Shedeur Sanders",
-              "pos": "QB",
-              "nfl": "CLE",
-              "score": 6.619352822273484,
-              "lo": 6,
-              "hi": 13,
-              "reason": "needs QB · 491704 adds (48h)"
+              "reason": "needs TE · 3002440 adds (48h)"
             },
             {
               "player": "Kyle Pitts Sr.",
               "pos": "TE",
               "nfl": "ATL",
-              "score": 5.9459981608296815,
+              "score": 6.027075507476141,
               "lo": 6,
               "hi": 11,
-              "reason": "needs TE · 107681 adds (48h)"
+              "reason": "needs TE · 376166 adds (48h)"
+            },
+            {
+              "player": "Shedeur Sanders",
+              "pos": "QB",
+              "nfl": "CLE",
+              "score": 5.715102194113866,
+              "lo": 6,
+              "hi": 11,
+              "reason": "needs QB · 1198800 adds (48h)"
             },
             {
               "player": "AJ Barner",
               "pos": "TE",
               "nfl": "SEA",
-              "score": 5.75774626966647,
+              "score": 5.592782989834935,
               "lo": 6,
               "hi": 11,
-              "reason": "needs TE · 147858 adds (48h)"
+              "reason": "needs TE · 417762 adds (48h)"
+            },
+            {
+              "player": "Sam Darnold",
+              "pos": "QB",
+              "nfl": "SEA",
+              "score": 5.136975334816571,
+              "lo": 6,
+              "hi": 11,
+              "reason": "needs QB · 501291 adds (48h)"
             }
           ]
         },
         {
           "name": "Nathan",
-          "remaining": 82,
-          "priority": 7,
+          "remaining": 80,
+          "priority": 6,
           "avgBid": 1.4,
           "maxBid": 12,
-          "claims": 13,
+          "claims": 14,
           "needs": {
             "QB": 0.45,
-            "RB": 1,
-            "WR": 2.25,
+            "RB": 0.25,
+            "WR": 0.75,
             "TE": 1.5,
             "K": 2.67,
             "DL": 3,
@@ -16528,49 +16528,49 @@
           },
           "targets": [
             {
-              "player": "Malachi Fields",
-              "pos": "WR",
-              "nfl": "NYG",
-              "score": 6.766842158132025,
+              "player": "Jason Myers",
+              "pos": "K",
+              "nfl": "SEA",
+              "score": 4.468106287705048,
               "lo": 1,
               "hi": 4,
-              "reason": "needs WR · 543255 adds (48h)"
+              "reason": "needs K · 111955 adds (48h)"
             },
             {
-              "player": "Jerry Jeudy",
-              "pos": "WR",
+              "player": "Sam Roush",
+              "pos": "TE",
+              "nfl": "CHI",
+              "score": 4.32,
+              "lo": 1,
+              "hi": 4,
+              "reason": "needs TE · 3002440 adds (48h)"
+            },
+            {
+              "player": "Cameron Dicker",
+              "pos": "K",
+              "nfl": "LAC",
+              "score": 4.217682857142857,
+              "lo": 1,
+              "hi": 2,
+              "reason": "needs K"
+            },
+            {
+              "player": "Chris Boswell",
+              "pos": "K",
+              "nfl": "PIT",
+              "score": 4.202854753219762,
+              "lo": 1,
+              "hi": 2,
+              "reason": "needs K · 101112 adds (48h)"
+            },
+            {
+              "player": "Jared Verse",
+              "pos": "DL",
               "nfl": "CLE",
-              "score": 5.648166614721959,
+              "score": 4.18,
               "lo": 1,
-              "hi": 4,
-              "reason": "needs WR · 342774 adds (48h)"
-            },
-            {
-              "player": "Marvin Harrison Jr.",
-              "pos": "WR",
-              "nfl": "HOU",
-              "score": 4.641108407005191,
-              "lo": 1,
-              "hi": 4,
-              "reason": "needs WR · 110468 adds (48h)"
-            },
-            {
-              "player": "Makai Lemon",
-              "pos": "WR",
-              "nfl": "PHI",
-              "score": 4.555750302734527,
-              "lo": 1,
-              "hi": 4,
-              "reason": "needs WR · 117032 adds (48h)"
-            },
-            {
-              "player": "Brian Thomas Jr.",
-              "pos": "WR",
-              "nfl": "JAX",
-              "score": 4.380070220764043,
-              "lo": 1,
-              "hi": 4,
-              "reason": "needs WR · 75655 adds (48h)"
+              "hi": 2,
+              "reason": "needs DL"
             }
           ]
         },
@@ -16583,7 +16583,7 @@
           "claims": 8,
           "needs": {
             "QB": 1.5,
-            "RB": 2.52,
+            "RB": 1.77,
             "WR": 0,
             "TE": 1.5,
             "K": 1.5,
@@ -16593,19 +16593,19 @@
           },
           "targets": [
             {
-              "player": "Dylan Sampson",
-              "pos": "RB",
-              "nfl": "CLE",
-              "score": 5.115625515642433,
-              "lo": 6,
-              "hi": 11,
-              "reason": "needs RB · 75755 adds (48h)"
+              "player": "Sam Roush",
+              "pos": "TE",
+              "nfl": "CHI",
+              "score": 4.32,
+              "lo": 8,
+              "hi": 15,
+              "reason": "needs TE · 3002440 adds (48h)"
             },
             {
               "player": "Rico Dowdle",
               "pos": "RB",
               "nfl": "PIT",
-              "score": 5.028999999999999,
+              "score": 3.6914999999999996,
               "lo": 6,
               "hi": 11,
               "reason": "needs RB"
@@ -16614,25 +16614,25 @@
               "player": "J.K. Dobbins",
               "pos": "RB",
               "nfl": "DEN",
-              "score": 5.0008,
+              "score": 3.6708,
               "lo": 6,
               "hi": 11,
-              "reason": "needs RB · Sus"
+              "reason": "needs RB"
             },
             {
-              "player": "Justice Hill",
-              "pos": "RB",
-              "nfl": "BAL",
-              "score": 4.7720498057917755,
+              "player": "Shedeur Sanders",
+              "pos": "QB",
+              "nfl": "CLE",
+              "score": 3.51526910646008,
               "lo": 6,
-              "hi": 11,
-              "reason": "needs RB · 132093 adds (48h)"
+              "hi": 13,
+              "reason": "needs QB · 1198800 adds (48h)"
             },
             {
               "player": "MarShawn Lloyd",
               "pos": "RB",
               "nfl": "GB",
-              "score": 4.7188,
+              "score": 3.4637999999999995,
               "lo": 6,
               "hi": 11,
               "reason": "needs RB"
@@ -16645,59 +16645,35 @@
           "player": "Sam Roush",
           "pos": "TE",
           "nfl": "CHI",
-          "adds": 931217,
-          "by": [
-            {
-              "team": "Lance",
-              "hi": 11
-            },
-            {
-              "team": "Zak",
-              "hi": 24
-            },
-            {
-              "team": "Jamie",
-              "hi": 13
-            }
-          ]
-        },
-        {
-          "player": "Malachi Fields",
-          "pos": "WR",
-          "nfl": "NYG",
-          "adds": 543255,
+          "adds": 3002440,
           "by": [
             {
               "team": "Aron",
-              "hi": 13
+              "hi": 11
             },
             {
-              "team": "Zak",
-              "hi": 24
-            },
-            {
-              "team": "Nathan",
-              "hi": 4
-            }
-          ]
-        },
-        {
-          "player": "Shedeur Sanders",
-          "pos": "QB",
-          "nfl": "CLE",
-          "adds": 491704,
-          "by": [
-            {
-              "team": "Ethan",
-              "hi": 21
+              "team": "Lance",
+              "hi": 11
             },
             {
               "team": "James",
               "hi": 5
             },
             {
+              "team": "Zak",
+              "hi": 24
+            },
+            {
               "team": "Jamie",
               "hi": 13
+            },
+            {
+              "team": "Nathan",
+              "hi": 4
+            },
+            {
+              "team": "Ben",
+              "hi": 15
             }
           ]
         },
@@ -16709,11 +16685,19 @@
           "by": [
             {
               "team": "Ethan",
-              "hi": 15
+              "hi": 17
+            },
+            {
+              "team": "Aron",
+              "hi": 9
             },
             {
               "team": "Lance",
               "hi": 9
+            },
+            {
+              "team": "James",
+              "hi": 4
             },
             {
               "team": "Zak",
@@ -16722,14 +16706,18 @@
           ]
         },
         {
-          "player": "Darren Waller",
+          "player": "Kyle Pitts Sr.",
           "pos": "TE",
-          "nfl": "CAR",
-          "adds": 512658,
+          "nfl": "ATL",
+          "adds": 376166,
           "by": [
             {
-              "team": "Lance",
+              "team": "Aron",
               "hi": 10
+            },
+            {
+              "team": "Zak",
+              "hi": 21
             },
             {
               "team": "Jamie",
@@ -16738,14 +16726,30 @@
           ]
         },
         {
-          "player": "Jerry Jeudy",
-          "pos": "WR",
+          "player": "Shedeur Sanders",
+          "pos": "QB",
           "nfl": "CLE",
-          "adds": 342774,
+          "adds": 1198800,
           "by": [
             {
-              "team": "Aron",
+              "team": "Ethan",
+              "hi": 19
+            },
+            {
+              "team": "Jamie",
               "hi": 11
+            }
+          ]
+        },
+        {
+          "player": "Jason Myers",
+          "pos": "K",
+          "nfl": "SEA",
+          "adds": 111955,
+          "by": [
+            {
+              "team": "Lance",
+              "hi": 9
             },
             {
               "team": "Nathan",
@@ -16757,43 +16761,11 @@
           "player": "Sam Darnold",
           "pos": "QB",
           "nfl": "SEA",
-          "adds": 176007,
+          "adds": 501291,
           "by": [
             {
               "team": "Ethan",
               "hi": 18
-            },
-            {
-              "team": "James",
-              "hi": 5
-            }
-          ]
-        },
-        {
-          "player": "Marvin Harrison Jr.",
-          "pos": "WR",
-          "nfl": "HOU",
-          "adds": 110468,
-          "by": [
-            {
-              "team": "Aron",
-              "hi": 11
-            },
-            {
-              "team": "Nathan",
-              "hi": 4
-            }
-          ]
-        },
-        {
-          "player": "Dylan Sampson",
-          "pos": "RB",
-          "nfl": "CLE",
-          "adds": 75755,
-          "by": [
-            {
-              "team": "Ben",
-              "hi": 11
             }
           ]
         },
@@ -16808,43 +16780,87 @@
               "hi": 11
             }
           ]
+        },
+        {
+          "player": "Rico Dowdle",
+          "pos": "RB",
+          "nfl": "PIT",
+          "adds": 0,
+          "by": [
+            {
+              "team": "Ben",
+              "hi": 11
+            }
+          ]
+        },
+        {
+          "player": "Cameron Dicker",
+          "pos": "K",
+          "nfl": "LAC",
+          "adds": 0,
+          "by": [
+            {
+              "team": "Nathan",
+              "hi": 2
+            }
+          ]
+        },
+        {
+          "player": "Caleb Downs",
+          "pos": "DB",
+          "nfl": "DAL",
+          "adds": 0,
+          "by": [
+            {
+              "team": "James",
+              "hi": 4
+            }
+          ]
         }
       ],
       "mine": [
         {
-          "player": "Malachi Fields",
-          "pos": "WR",
+          "player": "Jared Verse",
+          "pos": "DL",
           "rivals": [
+            "Ethan",
+            "Lance",
+            "James",
+            "Zak"
+          ],
+          "beat": 19
+        },
+        {
+          "player": "Sam Roush",
+          "pos": "TE",
+          "rivals": [
+            "Lance",
+            "James",
             "Zak",
-            "Nathan"
+            "Jamie",
+            "Nathan",
+            "Ben"
           ],
           "beat": 25
         },
         {
-          "player": "Jerry Jeudy",
-          "pos": "WR",
+          "player": "Kyle Pitts Sr.",
+          "pos": "TE",
           "rivals": [
-            "Nathan"
+            "Zak",
+            "Jamie"
           ],
-          "beat": 5
+          "beat": 22
         },
         {
-          "player": "Marvin Harrison Jr.",
-          "pos": "WR",
-          "rivals": [
-            "Nathan"
-          ],
-          "beat": 5
-        },
-        {
-          "player": "Makai Lemon",
-          "pos": "WR",
+          "player": "AJ Barner",
+          "pos": "TE",
           "rivals": [],
           "beat": 1
         },
         {
-          "player": "Brian Thomas Jr.",
-          "pos": "WR",
+          "player": "Dalton Kincaid",
+          "pos": "TE",
           "rivals": [],
           "beat": 1
         }
