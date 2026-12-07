@@ -16116,7 +16116,7 @@
     "injuryData": true,
     "snapData": true,
     "waiverIntel": {
-      "generated": "2026-12-07T03:57:27.191Z",
+      "generated": "2026-12-07T14:44:49.875Z",
       "week": 13,
       "teams": [
         {
@@ -16142,8 +16142,8 @@
               "pos": "LB",
               "nfl": "BAL",
               "score": 6.11145,
-              "lo": 8,
-              "hi": 15,
+              "lo": 7,
+              "hi": 14,
               "reason": "needs LB"
             },
             {
@@ -16174,13 +16174,13 @@
               "reason": "needs DL"
             },
             {
-              "player": "Bo Nix",
-              "pos": "QB",
-              "nfl": "DEN",
-              "score": 3.683607952672259,
-              "lo": 8,
-              "hi": 15,
-              "reason": "needs QB · 56754 adds (48h)"
+              "player": "Emanuel Wilson",
+              "pos": "RB",
+              "nfl": "SEA",
+              "score": 3.7492,
+              "lo": 11,
+              "hi": 22,
+              "reason": "1517310 adds (48h)"
             }
           ]
         },
@@ -16215,19 +16215,19 @@
               "player": "AJ Barner",
               "pos": "TE",
               "nfl": "SEA",
-              "score": 3.4062547605616116,
+              "score": 3.484745505664631,
               "lo": 4,
               "hi": 9,
-              "reason": "needs TE · 327006 adds (48h)"
+              "reason": "needs TE · 313560 adds (48h)"
             },
             {
               "player": "Kyle Pitts Sr.",
               "pos": "TE",
               "nfl": "ATL",
-              "score": 3.128498544269021,
+              "score": 3.144641660833976,
               "lo": 4,
-              "hi": 9,
-              "reason": "needs TE · 113736 adds (48h)"
+              "hi": 8,
+              "reason": "needs TE · 105497 adds (48h)"
             },
             {
               "player": "Tyler Warren",
@@ -16242,10 +16242,10 @@
               "player": "Hunter Henry",
               "pos": "TE",
               "nfl": "NE",
-              "score": 2.8427844050802493,
+              "score": 2.8619209775194263,
               "lo": 4,
               "hi": 8,
-              "reason": "needs TE · 58104 adds (48h)"
+              "reason": "needs TE · 57372 adds (48h)"
             }
           ]
         },
@@ -16268,6 +16268,15 @@
           },
           "targets": [
             {
+              "player": "Emanuel Wilson",
+              "pos": "RB",
+              "nfl": "SEA",
+              "score": 4.4187,
+              "lo": 6,
+              "hi": 11,
+              "reason": "1517310 adds (48h)"
+            },
+            {
               "player": "Jared Verse",
               "pos": "DL",
               "nfl": "CLE",
@@ -16277,31 +16286,22 @@
               "reason": "needs DL"
             },
             {
-              "player": "Emanuel Wilson",
-              "pos": "RB",
-              "nfl": "SEA",
-              "score": 3.9818095853851267,
-              "lo": 6,
-              "hi": 11,
-              "reason": "1466847 adds (48h)"
-            },
-            {
               "player": "Jason Myers",
               "pos": "K",
               "nfl": "SEA",
-              "score": 3.51407707511152,
+              "score": 3.5774287307330552,
               "lo": 4,
-              "hi": 9,
-              "reason": "needs K · 130355 adds (48h)"
+              "hi": 8,
+              "reason": "needs K · 131545 adds (48h)"
             },
             {
               "player": "AJ Barner",
               "pos": "TE",
               "nfl": "SEA",
-              "score": 3.2071879239054133,
+              "score": 3.281091547541373,
               "lo": 4,
               "hi": 9,
-              "reason": "needs TE · 327006 adds (48h)"
+              "reason": "needs TE · 313560 adds (48h)"
             },
             {
               "player": "Cameron Dicker",
@@ -16336,19 +16336,19 @@
               "player": "AJ Barner",
               "pos": "TE",
               "nfl": "SEA",
-              "score": 5.6530066379825525,
+              "score": 5.783269561421199,
               "lo": 1,
               "hi": 4,
-              "reason": "needs TE · 327006 adds (48h)"
+              "reason": "needs TE · 313560 adds (48h)"
             },
             {
               "player": "Kyle Pitts Sr.",
               "pos": "TE",
               "nfl": "ATL",
-              "score": 5.192043543670708,
+              "score": 5.218834594697194,
               "lo": 1,
               "hi": 4,
-              "reason": "needs TE · 113736 adds (48h)"
+              "reason": "needs TE · 105497 adds (48h)"
             },
             {
               "player": "Tyler Warren",
@@ -16363,10 +16363,10 @@
               "player": "Hunter Henry",
               "pos": "TE",
               "nfl": "NE",
-              "score": 4.7178735126735845,
+              "score": 4.749632490974158,
               "lo": 1,
               "hi": 4,
-              "reason": "needs TE · 58104 adds (48h)"
+              "reason": "needs TE · 57372 adds (48h)"
             },
             {
               "player": "Dalton Kincaid",
@@ -16410,19 +16410,19 @@
               "player": "AJ Barner",
               "pos": "TE",
               "nfl": "SEA",
-              "score": 3.5954911361483677,
+              "score": 3.6783424782015546,
               "lo": 8,
               "hi": 15,
-              "reason": "needs TE · 327006 adds (48h)"
+              "reason": "needs TE · 313560 adds (48h)"
             },
             {
               "player": "Kyle Pitts Sr.",
               "pos": "TE",
               "nfl": "ATL",
-              "score": 3.3023040189506325,
-              "lo": 8,
-              "hi": 15,
-              "reason": "needs TE · 113736 adds (48h)"
+              "score": 3.319343975324752,
+              "lo": 7,
+              "hi": 14,
+              "reason": "needs TE · 105497 adds (48h)"
             },
             {
               "player": "Tyler Warren",
@@ -16437,10 +16437,10 @@
               "player": "Hunter Henry",
               "pos": "TE",
               "nfl": "NE",
-              "score": 3.0007168720291517,
+              "score": 3.020916587381616,
               "lo": 7,
               "hi": 14,
-              "reason": "needs TE · 58104 adds (48h)"
+              "reason": "needs TE · 57372 adds (48h)"
             }
           ]
         },
@@ -16466,19 +16466,19 @@
               "player": "AJ Barner",
               "pos": "TE",
               "nfl": "SEA",
-              "score": 6.021157405033151,
+              "score": 6.159903671629397,
               "lo": 5,
               "hi": 10,
-              "reason": "needs TE · 327006 adds (48h)"
+              "reason": "needs TE · 313560 adds (48h)"
             },
             {
               "player": "Kyle Pitts Sr.",
               "pos": "TE",
               "nfl": "ATL",
-              "score": 5.530174194414936,
-              "lo": 5,
-              "hi": 10,
-              "reason": "needs TE · 113736 adds (48h)"
+              "score": 5.558710006524705,
+              "lo": 4,
+              "hi": 9,
+              "reason": "needs TE · 105497 adds (48h)"
             },
             {
               "player": "Tyler Warren",
@@ -16493,10 +16493,10 @@
               "player": "Hunter Henry",
               "pos": "TE",
               "nfl": "NE",
-              "score": 5.025123948374178,
+              "score": 5.058951222887874,
               "lo": 4,
               "hi": 9,
-              "reason": "needs TE · 58104 adds (48h)"
+              "reason": "needs TE · 57372 adds (48h)"
             },
             {
               "player": "Dalton Kincaid",
@@ -16528,13 +16528,31 @@
           },
           "targets": [
             {
+              "player": "Emanuel Wilson",
+              "pos": "RB",
+              "nfl": "SEA",
+              "score": 5.139209523809524,
+              "lo": 1,
+              "hi": 4,
+              "reason": "needs RB · 1517310 adds (48h)"
+            },
+            {
               "player": "Bo Nix",
               "pos": "QB",
               "nfl": "DEN",
-              "score": 5.011711500234367,
+              "score": 5.047368510248871,
               "lo": 1,
               "hi": 2,
-              "reason": "needs QB · 56754 adds (48h)"
+              "reason": "needs QB · 57084 adds (48h)"
+            },
+            {
+              "player": "Pat Bryant",
+              "pos": "WR",
+              "nfl": "DEN",
+              "score": 4.886943743485888,
+              "lo": 1,
+              "hi": 2,
+              "reason": "needs WR · 409264 adds (48h)"
             },
             {
               "player": "Justin Herbert",
@@ -16549,28 +16567,10 @@
               "player": "Jason Myers",
               "pos": "K",
               "nfl": "SEA",
-              "score": 4.771992275892591,
+              "score": 4.858021581690153,
               "lo": 1,
               "hi": 2,
-              "reason": "needs K · 130355 adds (48h)"
-            },
-            {
-              "player": "Emanuel Wilson",
-              "pos": "RB",
-              "nfl": "SEA",
-              "score": 4.631080123838979,
-              "lo": 1,
-              "hi": 4,
-              "reason": "needs RB · 1466847 adds (48h)"
-            },
-            {
-              "player": "Baker Mayfield",
-              "pos": "QB",
-              "nfl": "TB",
-              "score": 4.482857142857144,
-              "lo": 1,
-              "hi": 2,
-              "reason": "needs QB"
+              "reason": "needs K · 131545 adds (48h)"
             }
           ]
         },
@@ -16596,28 +16596,28 @@
               "player": "Emanuel Wilson",
               "pos": "RB",
               "nfl": "SEA",
-              "score": 11.342124273521268,
+              "score": 12.586599999999999,
               "lo": 8,
               "hi": 15,
-              "reason": "needs RB · 1466847 adds (48h)"
+              "reason": "needs RB · 1517310 adds (48h)"
             },
             {
               "player": "Sean Tucker",
               "pos": "RB",
               "nfl": "TB",
-              "score": 5.6333831118879285,
+              "score": 5.618023548253158,
               "lo": 5,
               "hi": 10,
-              "reason": "needs RB · 294849 adds (48h)"
+              "reason": "needs RB · 257373 adds (48h)"
             },
             {
               "player": "RJ Harvey",
               "pos": "RB",
               "nfl": "DEN",
-              "score": 5.541145959297305,
+              "score": 5.615186096447001,
               "lo": 5,
               "hi": 10,
-              "reason": "needs RB · 86916 adds (48h)"
+              "reason": "needs RB · 89960 adds (48h)"
             },
             {
               "player": "Jonathon Brooks",
@@ -16632,10 +16632,10 @@
               "player": "Dylan Sampson",
               "pos": "RB",
               "nfl": "CLE",
-              "score": 4.771120073472079,
+              "score": 4.808858568123851,
               "lo": 5,
               "hi": 10,
-              "reason": "needs RB · 69875 adds (48h)"
+              "reason": "needs RB · 68415 adds (48h)"
             }
           ]
         }
@@ -16645,7 +16645,7 @@
           "player": "AJ Barner",
           "pos": "TE",
           "nfl": "SEA",
-          "adds": 327006,
+          "adds": 313560,
           "by": [
             {
               "team": "Aron",
@@ -16669,11 +16669,11 @@
           "player": "Kyle Pitts Sr.",
           "pos": "TE",
           "nfl": "ATL",
-          "adds": 113736,
+          "adds": 105497,
           "by": [
             {
               "team": "Aron",
-              "hi": 9
+              "hi": 8
             },
             {
               "team": "James",
@@ -16681,11 +16681,31 @@
             },
             {
               "team": "Zak",
-              "hi": 15
+              "hi": 14
             },
             {
               "team": "Jamie",
-              "hi": 10
+              "hi": 9
+            }
+          ]
+        },
+        {
+          "player": "Emanuel Wilson",
+          "pos": "RB",
+          "nfl": "SEA",
+          "adds": 1517310,
+          "by": [
+            {
+              "team": "Lance",
+              "hi": 11
+            },
+            {
+              "team": "Nathan",
+              "hi": 4
+            },
+            {
+              "team": "Ben",
+              "hi": 15
             }
           ]
         },
@@ -16710,38 +16730,6 @@
           ]
         },
         {
-          "player": "Emanuel Wilson",
-          "pos": "RB",
-          "nfl": "SEA",
-          "adds": 1466847,
-          "by": [
-            {
-              "team": "Lance",
-              "hi": 11
-            },
-            {
-              "team": "Ben",
-              "hi": 15
-            }
-          ]
-        },
-        {
-          "player": "Jason Myers",
-          "pos": "K",
-          "nfl": "SEA",
-          "adds": 130355,
-          "by": [
-            {
-              "team": "Lance",
-              "hi": 9
-            },
-            {
-              "team": "Nathan",
-              "hi": 2
-            }
-          ]
-        },
-        {
           "player": "Tyler Warren",
           "pos": "TE",
           "nfl": "IND",
@@ -16758,10 +16746,22 @@
           ]
         },
         {
+          "player": "Pat Bryant",
+          "pos": "WR",
+          "nfl": "DEN",
+          "adds": 409264,
+          "by": [
+            {
+              "team": "Nathan",
+              "hi": 2
+            }
+          ]
+        },
+        {
           "player": "Sean Tucker",
           "pos": "RB",
           "nfl": "TB",
-          "adds": 294849,
+          "adds": 257373,
           "by": [
             {
               "team": "Ben",
@@ -16770,10 +16770,22 @@
           ]
         },
         {
+          "player": "Jason Myers",
+          "pos": "K",
+          "nfl": "SEA",
+          "adds": 131545,
+          "by": [
+            {
+              "team": "Lance",
+              "hi": 8
+            }
+          ]
+        },
+        {
           "player": "RJ Harvey",
           "pos": "RB",
           "nfl": "DEN",
-          "adds": 86916,
+          "adds": 89960,
           "by": [
             {
               "team": "Ben",
@@ -16785,23 +16797,11 @@
           "player": "Bo Nix",
           "pos": "QB",
           "nfl": "DEN",
-          "adds": 56754,
+          "adds": 57084,
           "by": [
             {
               "team": "Nathan",
               "hi": 2
-            }
-          ]
-        },
-        {
-          "player": "T.J. Watt",
-          "pos": "LB",
-          "nfl": "PIT",
-          "adds": 0,
-          "by": [
-            {
-              "team": "Ethan",
-              "hi": 14
             }
           ]
         }
@@ -16834,7 +16834,7 @@
             "Zak",
             "Jamie"
           ],
-          "beat": 16
+          "beat": 15
         },
         {
           "player": "Tyler Warren",
