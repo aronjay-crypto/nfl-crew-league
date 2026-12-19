@@ -18362,7 +18362,7 @@
     "injuryData": true,
     "snapData": true,
     "waiverIntel": {
-      "generated": "2026-12-19T09:49:02.790Z",
+      "generated": "2026-12-19T15:18:41.534Z",
       "week": 15,
       "teams": [
         {
@@ -18387,19 +18387,19 @@
               "player": "Cade Otton",
               "pos": "TE",
               "nfl": "TB",
-              "score": 5.385578141556045,
+              "score": 5.3793868442511545,
               "lo": 11,
               "hi": 22,
-              "reason": "needs TE · 253998 adds (48h)"
+              "reason": "needs TE · 231030 adds (48h)"
             },
             {
               "player": "Tommy Tremble",
               "pos": "TE",
               "nfl": "CAR",
-              "score": 4.638269364247872,
+              "score": 5.215784139711879,
               "lo": 11,
               "hi": 21,
-              "reason": "needs TE · 608100 adds (48h)"
+              "reason": "needs TE · 624328 adds (48h)"
             },
             {
               "player": "Tyler Warren",
@@ -18423,10 +18423,10 @@
               "player": "Brenton Strange",
               "pos": "TE",
               "nfl": "JAX",
-              "score": 4.013872438835644,
+              "score": 4.010662734438706,
               "lo": 9,
               "hi": 18,
-              "reason": "needs TE · 28917 adds (48h)"
+              "reason": "needs TE · 26001 adds (48h)"
             }
           ]
         },
@@ -18471,19 +18471,19 @@
               "player": "Matthew Stafford",
               "pos": "QB",
               "nfl": "LAR",
-              "score": 6.038353110420905,
+              "score": 6.089882130161115,
               "lo": 5,
               "hi": 10,
-              "reason": "needs QB · 96039 adds (48h)"
+              "reason": "needs QB · 92583 adds (48h)"
             },
             {
               "player": "Bo Nix",
               "pos": "QB",
               "nfl": "DEN",
-              "score": 5.5420421465329985,
+              "score": 5.56048408614873,
               "lo": 4,
               "hi": 9,
-              "reason": "needs QB · 23664 adds (48h)"
+              "reason": "needs QB · 23364 adds (48h)"
             },
             {
               "player": "Justin Herbert",
@@ -18507,10 +18507,10 @@
               "player": "Bryce Young",
               "pos": "QB",
               "nfl": "CAR",
-              "score": 4.931912580386243,
+              "score": 4.958476617154065,
               "lo": 4,
               "hi": 9,
-              "reason": "needs QB · 45148 adds (48h)"
+              "reason": "needs QB · 43748 adds (48h)"
             }
           ]
         },
@@ -18545,10 +18545,10 @@
               "player": "Brandon Aubrey",
               "pos": "K",
               "nfl": "DAL",
-              "score": 2.594320684054323,
+              "score": 2.598008783442706,
               "lo": 2,
               "hi": 5,
-              "reason": "needs K · 22176 adds (48h)"
+              "reason": "needs K · 20930 adds (48h)"
             },
             {
               "player": "Caleb Downs",
@@ -18601,10 +18601,19 @@
               "player": "Cade Otton",
               "pos": "TE",
               "nfl": "TB",
-              "score": 4.599447998888823,
+              "score": 4.594160442149135,
               "lo": 9,
               "hi": 18,
-              "reason": "needs TE · 253998 adds (48h)"
+              "reason": "needs TE · 231030 adds (48h)"
+            },
+            {
+              "player": "Tommy Tremble",
+              "pos": "TE",
+              "nfl": "CAR",
+              "score": 4.454438742411887,
+              "lo": 9,
+              "hi": 18,
+              "reason": "needs TE · 624328 adds (48h)"
             },
             {
               "player": "Jared Verse",
@@ -18614,15 +18623,6 @@
               "lo": 8,
               "hi": 15,
               "reason": "needs DL"
-            },
-            {
-              "player": "Tommy Tremble",
-              "pos": "TE",
-              "nfl": "CAR",
-              "score": 3.961223509335873,
-              "lo": 8,
-              "hi": 17,
-              "reason": "needs TE · 608100 adds (48h)"
             },
             {
               "player": "Tyler Warren",
@@ -18653,7 +18653,7 @@
           "claims": 8,
           "needs": {
             "QB": 1.5,
-            "RB": 1.46,
+            "RB": 0.71,
             "WR": 0.43,
             "TE": 2.67,
             "K": 1.6,
@@ -18666,19 +18666,19 @@
               "player": "Cade Otton",
               "pos": "TE",
               "nfl": "TB",
-              "score": 5.575657370081552,
+              "score": 5.569247556401195,
               "lo": 6,
               "hi": 11,
-              "reason": "needs TE · 253998 adds (48h)"
+              "reason": "needs TE · 231030 adds (48h)"
             },
             {
               "player": "Tommy Tremble",
               "pos": "TE",
               "nfl": "CAR",
-              "score": 4.8019729888683855,
+              "score": 5.399870638760533,
               "lo": 6,
               "hi": 11,
-              "reason": "needs TE · 608100 adds (48h)"
+              "reason": "needs TE · 624328 adds (48h)"
             },
             {
               "player": "Tyler Warren",
@@ -18731,10 +18731,10 @@
               "player": "Brandon Aubrey",
               "pos": "K",
               "nfl": "DAL",
-              "score": 4.189600332757903,
+              "score": 4.19555628975265,
               "lo": 1,
               "hi": 4,
-              "reason": "needs K · 22176 adds (48h)"
+              "reason": "needs K · 20930 adds (48h)"
             },
             {
               "player": "Jared Verse",
@@ -18767,10 +18767,10 @@
               "player": "Trey Smack",
               "pos": "K",
               "nfl": "GB",
-              "score": 3.451294878266564,
+              "score": 3.461619010600707,
               "lo": 1,
               "hi": 4,
-              "reason": "needs K · 31676 adds (48h)"
+              "reason": "needs K · 30108 adds (48h)"
             }
           ]
         },
@@ -18796,10 +18796,10 @@
               "player": "RJ Harvey",
               "pos": "RB",
               "nfl": "DEN",
-              "score": 4.591278435779907,
+              "score": 4.593088121772221,
               "lo": 6,
               "hi": 13,
-              "reason": "needs RB · 23288 adds (48h)"
+              "reason": "needs RB · 21456 adds (48h)"
             },
             {
               "player": "Rico Dowdle",
@@ -18823,10 +18823,10 @@
               "player": "Dylan Sampson",
               "pos": "RB",
               "nfl": "CLE",
-              "score": 4.181694282437447,
+              "score": 4.224155668388149,
               "lo": 6,
               "hi": 11,
-              "reason": "needs RB · 45875 adds (48h)"
+              "reason": "needs RB · 46685 adds (48h)"
             },
             {
               "player": "Jonathon Brooks",
@@ -18845,7 +18845,7 @@
           "player": "Tommy Tremble",
           "pos": "TE",
           "nfl": "CAR",
-          "adds": 608100,
+          "adds": 624328,
           "by": [
             {
               "team": "Ethan",
@@ -18853,7 +18853,7 @@
             },
             {
               "team": "Zak",
-              "hi": 17
+              "hi": 18
             },
             {
               "team": "Jamie",
@@ -18865,7 +18865,7 @@
           "player": "Cade Otton",
           "pos": "TE",
           "nfl": "TB",
-          "adds": 253998,
+          "adds": 231030,
           "by": [
             {
               "team": "Ethan",
@@ -18905,7 +18905,7 @@
           "player": "Brandon Aubrey",
           "pos": "K",
           "nfl": "DAL",
-          "adds": 22176,
+          "adds": 20930,
           "by": [
             {
               "team": "James",
@@ -18937,7 +18937,7 @@
           "player": "Matthew Stafford",
           "pos": "QB",
           "nfl": "LAR",
-          "adds": 96039,
+          "adds": 92583,
           "by": [
             {
               "team": "Lance",
@@ -18949,7 +18949,7 @@
           "player": "Bo Nix",
           "pos": "QB",
           "nfl": "DEN",
-          "adds": 23664,
+          "adds": 23364,
           "by": [
             {
               "team": "Lance",
@@ -18961,7 +18961,7 @@
           "player": "RJ Harvey",
           "pos": "RB",
           "nfl": "DEN",
-          "adds": 23288,
+          "adds": 21456,
           "by": [
             {
               "team": "Ben",
