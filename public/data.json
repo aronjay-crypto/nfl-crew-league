@@ -19476,7 +19476,7 @@
     "injuryData": true,
     "snapData": true,
     "waiverIntel": {
-      "generated": "2026-12-25T16:59:11.365Z",
+      "generated": "2026-12-25T21:52:35.553Z",
       "week": 16,
       "teams": [
         {
@@ -19488,7 +19488,7 @@
           "claims": 4,
           "needs": {
             "QB": 1.5,
-            "RB": 0.16,
+            "RB": 0.91,
             "WR": 0,
             "TE": 2.25,
             "K": 1.5,
@@ -19501,46 +19501,46 @@
               "player": "Gunnar Helm",
               "pos": "TE",
               "nfl": "TEN",
-              "score": 5.238292967803911,
+              "score": 5.448262469880286,
               "lo": 11,
               "hi": 21,
-              "reason": "needs TE · 361886 adds (48h)"
+              "reason": "needs TE · 323568 adds (48h)"
             },
             {
               "player": "Colston Loveland",
               "pos": "TE",
               "nfl": "CHI",
-              "score": 4.50595401036827,
+              "score": 4.513214472488384,
               "lo": 10,
               "hi": 19,
-              "reason": "needs TE · 39597 adds (48h)"
+              "reason": "needs TE · 32898 adds (48h)"
             },
             {
               "player": "Brenton Strange",
               "pos": "TE",
               "nfl": "JAX",
-              "score": 4.414344457786384,
+              "score": 4.507485210332587,
               "lo": 10,
               "hi": 19,
-              "reason": "needs TE · 123354 adds (48h)"
+              "reason": "needs TE · 113733 adds (48h)"
+            },
+            {
+              "player": "Kyle Pitts Sr.",
+              "pos": "TE",
+              "nfl": "ATL",
+              "score": 4.285043673903897,
+              "lo": 9,
+              "hi": 18,
+              "reason": "needs TE · 33110 adds (48h)"
             },
             {
               "player": "Hunter Henry",
               "pos": "TE",
               "nfl": "NE",
-              "score": 4.097672857748719,
+              "score": 4.12496720898847,
               "lo": 9,
               "hi": 18,
-              "reason": "needs TE · 42078 adds (48h)"
-            },
-            {
-              "player": "Juwan Johnson",
-              "pos": "TE",
-              "nfl": "NO",
-              "score": 4.058322255390529,
-              "lo": 9,
-              "hi": 18,
-              "reason": "needs TE · 50992 adds (48h)"
+              "reason": "needs TE · 38082 adds (48h)"
             }
           ]
         },
@@ -19553,7 +19553,7 @@
           "claims": 18,
           "needs": {
             "QB": 0.5,
-            "RB": 0.36,
+            "RB": 1.11,
             "WR": 0,
             "TE": 1.5,
             "K": 2.36,
@@ -19573,7 +19573,7 @@
           "needs": {
             "QB": 0.9,
             "RB": 0.75,
-            "WR": 0.57,
+            "WR": 2.82,
             "TE": 1.55,
             "K": 1.5,
             "DL": 3,
@@ -19582,49 +19582,49 @@
           },
           "targets": [
             {
-              "player": "Gunnar Helm",
-              "pos": "TE",
+              "player": "Elic Ayomanor",
+              "pos": "WR",
               "nfl": "TEN",
-              "score": 3.4774263197775555,
-              "lo": 5,
-              "hi": 10,
-              "reason": "needs TE · 361886 adds (48h)"
-            },
-            {
-              "player": "Colston Loveland",
-              "pos": "TE",
-              "nfl": "CHI",
-              "score": 2.991265125427097,
+              "score": 5.366562275156757,
               "lo": 4,
               "hi": 9,
-              "reason": "needs TE · 39597 adds (48h)"
+              "reason": "needs WR · 258168 adds (48h)"
             },
             {
-              "player": "Jared Verse",
-              "pos": "DL",
-              "nfl": "CLE",
-              "score": 2.9441176470588237,
-              "lo": 4,
-              "hi": 8,
-              "reason": "needs DL · Questionable"
-            },
-            {
-              "player": "Brenton Strange",
-              "pos": "TE",
-              "nfl": "JAX",
-              "score": 2.930450376949055,
+              "player": "Quentin Johnston",
+              "pos": "WR",
+              "nfl": "LAC",
+              "score": 5.038847401098971,
               "lo": 4,
               "hi": 9,
-              "reason": "needs TE · 123354 adds (48h)"
+              "reason": "needs WR · 112651 adds (48h)"
             },
             {
-              "player": "Brandon Aubrey",
-              "pos": "K",
-              "nfl": "DAL",
-              "score": 2.8177422260588236,
+              "player": "Isaac TeSlaa",
+              "pos": "WR",
+              "nfl": "DET",
+              "score": 4.977598863681531,
               "lo": 4,
               "hi": 9,
-              "reason": "needs K · 69132 adds (48h)"
+              "reason": "needs WR · 201536 adds (48h)"
+            },
+            {
+              "player": "Jaylen Waddle",
+              "pos": "WR",
+              "nfl": "DEN",
+              "score": 4.77910588235294,
+              "lo": 4,
+              "hi": 9,
+              "reason": "needs WR"
+            },
+            {
+              "player": "Jordyn Tyson",
+              "pos": "WR",
+              "nfl": "NO",
+              "score": 4.6078117647058825,
+              "lo": 4,
+              "hi": 9,
+              "reason": "needs WR"
             }
           ]
         },
@@ -19638,7 +19638,7 @@
           "needs": {
             "QB": 0,
             "RB": 0,
-            "WR": 0.75,
+            "WR": 2.25,
             "TE": 0,
             "K": 1.5,
             "DL": 3,
@@ -19647,49 +19647,49 @@
           },
           "targets": [
             {
+              "player": "Elic Ayomanor",
+              "pos": "WR",
+              "nfl": "TEN",
+              "score": 4.793416372830606,
+              "lo": 2,
+              "hi": 5,
+              "reason": "needs WR · 258168 adds (48h)"
+            },
+            {
+              "player": "Quentin Johnston",
+              "pos": "WR",
+              "nfl": "LAC",
+              "score": 4.500701267259074,
+              "lo": 2,
+              "hi": 5,
+              "reason": "needs WR · 112651 adds (48h)"
+            },
+            {
+              "player": "Isaac TeSlaa",
+              "pos": "WR",
+              "nfl": "DET",
+              "score": 4.445994039984774,
+              "lo": 2,
+              "hi": 5,
+              "reason": "needs WR · 201536 adds (48h)"
+            },
+            {
+              "player": "Jaylen Waddle",
+              "pos": "WR",
+              "nfl": "DEN",
+              "score": 4.2687,
+              "lo": 2,
+              "hi": 5,
+              "reason": "needs WR"
+            },
+            {
               "player": "Jared Verse",
               "pos": "DL",
               "nfl": "CLE",
-              "score": 2.86,
-              "lo": 1,
-              "hi": 4,
-              "reason": "needs DL · Questionable"
-            },
-            {
-              "player": "Brandon Aubrey",
-              "pos": "K",
-              "nfl": "DAL",
-              "score": 2.708722437550595,
+              "score": 4.18,
               "lo": 2,
               "hi": 5,
-              "reason": "needs K · 69132 adds (48h)"
-            },
-            {
-              "player": "Jason Myers",
-              "pos": "K",
-              "nfl": "SEA",
-              "score": 2.6070115707957013,
-              "lo": 2,
-              "hi": 5,
-              "reason": "needs K · 87675 adds (48h)"
-            },
-            {
-              "player": "Caleb Downs",
-              "pos": "DB",
-              "nfl": "DAL",
-              "score": 2.4948,
-              "lo": 2,
-              "hi": 5,
-              "reason": "needs DB"
-            },
-            {
-              "player": "Charlie Smyth",
-              "pos": "K",
-              "nfl": "NO",
-              "score": 2.4515762991802723,
-              "lo": 2,
-              "hi": 5,
-              "reason": "needs K · 218864 adds (48h)"
+              "reason": "needs DL"
             }
           ]
         },
@@ -19702,7 +19702,7 @@
           "claims": 8,
           "needs": {
             "QB": 0.29,
-            "RB": 0.75,
+            "RB": 1.5,
             "WR": 1.84,
             "TE": 2.93,
             "K": 2.2,
@@ -19715,46 +19715,46 @@
               "player": "Gunnar Helm",
               "pos": "TE",
               "nfl": "TEN",
-              "score": 5.897929860045886,
+              "score": 6.134339966087434,
               "lo": 8,
               "hi": 15,
-              "reason": "needs TE · 361886 adds (48h)"
+              "reason": "needs TE · 323568 adds (48h)"
             },
             {
               "player": "Colston Loveland",
               "pos": "TE",
               "nfl": "CHI",
-              "score": 5.073370441303533,
+              "score": 5.081545183838774,
               "lo": 7,
               "hi": 14,
-              "reason": "needs TE · 39597 adds (48h)"
+              "reason": "needs TE · 32898 adds (48h)"
             },
             {
               "player": "Brenton Strange",
               "pos": "TE",
               "nfl": "JAX",
-              "score": 4.970224870989115,
+              "score": 5.075094459041136,
               "lo": 7,
               "hi": 14,
-              "reason": "needs TE · 123354 adds (48h)"
+              "reason": "needs TE · 113733 adds (48h)"
+            },
+            {
+              "player": "Kyle Pitts Sr.",
+              "pos": "TE",
+              "nfl": "ATL",
+              "score": 4.8246417661732774,
+              "lo": 7,
+              "hi": 14,
+              "reason": "needs TE · 33110 adds (48h)"
             },
             {
               "player": "Hunter Henry",
               "pos": "TE",
               "nfl": "NE",
-              "score": 4.613676106502261,
-              "lo": 7,
-              "hi": 14,
-              "reason": "needs TE · 42078 adds (48h)"
-            },
-            {
-              "player": "Juwan Johnson",
-              "pos": "TE",
-              "nfl": "NO",
-              "score": 4.569370243106374,
+              "score": 4.644407524194425,
               "lo": 6,
               "hi": 13,
-              "reason": "needs TE · 50992 adds (48h)"
+              "reason": "needs TE · 38082 adds (48h)"
             }
           ]
         },
@@ -19780,46 +19780,46 @@
               "player": "Fernando Mendoza",
               "pos": "QB",
               "nfl": "LV",
-              "score": 4.278719525763369,
+              "score": 4.349924397195931,
               "lo": 6,
               "hi": 11,
-              "reason": "needs QB · 393712 adds (48h)"
+              "reason": "needs QB · 330832 adds (48h)"
+            },
+            {
+              "player": "Jared Verse",
+              "pos": "DL",
+              "nfl": "CLE",
+              "score": 4.18,
+              "lo": 4,
+              "hi": 9,
+              "reason": "needs DL"
             },
             {
               "player": "Gunnar Helm",
               "pos": "TE",
               "nfl": "TEN",
-              "score": 3.8893469355720542,
+              "score": 4.045245859989546,
               "lo": 6,
               "hi": 11,
-              "reason": "needs TE · 361886 adds (48h)"
+              "reason": "needs TE · 323568 adds (48h)"
             },
             {
               "player": "Colston Loveland",
               "pos": "TE",
               "nfl": "CHI",
-              "score": 3.345597225998924,
+              "score": 3.350988000488108,
               "lo": 5,
               "hi": 10,
-              "reason": "needs TE · 39597 adds (48h)"
+              "reason": "needs TE · 32898 adds (48h)"
             },
             {
               "player": "Brenton Strange",
               "pos": "TE",
               "nfl": "JAX",
-              "score": 3.277578630094989,
+              "score": 3.3467341169528226,
               "lo": 5,
               "hi": 10,
-              "reason": "needs TE · 123354 adds (48h)"
-            },
-            {
-              "player": "Justin Herbert",
-              "pos": "QB",
-              "nfl": "LAC",
-              "score": 3.2319,
-              "lo": 5,
-              "hi": 10,
-              "reason": "needs QB"
+              "reason": "needs TE · 113733 adds (48h)"
             }
           ]
         },
@@ -19842,6 +19842,15 @@
           },
           "targets": [
             {
+              "player": "Jared Verse",
+              "pos": "DL",
+              "nfl": "CLE",
+              "score": 4.18,
+              "lo": 1,
+              "hi": 2,
+              "reason": "needs DL"
+            },
+            {
               "player": "Caleb Downs",
               "pos": "DB",
               "nfl": "DAL",
@@ -19854,37 +19863,28 @@
               "player": "Gunnar Helm",
               "pos": "TE",
               "nfl": "TEN",
-              "score": 3.2867720582299054,
+              "score": 3.41851762816018,
               "lo": 1,
               "hi": 4,
-              "reason": "needs TE · 361886 adds (48h)"
+              "reason": "needs TE · 323568 adds (48h)"
             },
             {
               "player": "Brandon Aubrey",
               "pos": "K",
               "nfl": "DAL",
-              "score": 3.23615182272668,
+              "score": 3.2704309714000246,
               "lo": 1,
               "hi": 2,
-              "reason": "needs K · 69132 adds (48h)"
+              "reason": "needs K · 62580 adds (48h)"
             },
             {
               "player": "Jason Myers",
               "pos": "K",
               "nfl": "SEA",
-              "score": 3.114636305936558,
+              "score": 3.1517206602838947,
               "lo": 1,
               "hi": 2,
-              "reason": "needs K · 87675 adds (48h)"
-            },
-            {
-              "player": "Charlie Smyth",
-              "pos": "K",
-              "nfl": "NO",
-              "score": 2.9289354269608796,
-              "lo": 1,
-              "hi": 2,
-              "reason": "needs K · 218864 adds (48h)"
+              "reason": "needs K · 78030 adds (48h)"
             }
           ]
         },
@@ -19910,46 +19910,46 @@
               "player": "Fernando Mendoza",
               "pos": "QB",
               "nfl": "LV",
-              "score": 4.50391529027723,
+              "score": 4.578867786522032,
               "lo": 7,
               "hi": 14,
-              "reason": "needs QB · 393712 adds (48h)"
+              "reason": "needs QB · 330832 adds (48h)"
             },
             {
               "player": "Gunnar Helm",
               "pos": "TE",
               "nfl": "TEN",
-              "score": 4.090205228019437,
+              "score": 4.254155270599334,
               "lo": 6,
               "hi": 13,
-              "reason": "needs TE · 361886 adds (48h)"
+              "reason": "needs TE · 323568 adds (48h)"
+            },
+            {
+              "player": "Jared Verse",
+              "pos": "DL",
+              "nfl": "CLE",
+              "score": 3.559333333333333,
+              "lo": 6,
+              "hi": 11,
+              "reason": "needs DL"
             },
             {
               "player": "Colston Loveland",
               "pos": "TE",
               "nfl": "CHI",
-              "score": 3.518374547529385,
+              "score": 3.524043718823174,
               "lo": 6,
               "hi": 13,
-              "reason": "needs TE · 39597 adds (48h)"
+              "reason": "needs TE · 32898 adds (48h)"
             },
             {
               "player": "Brenton Strange",
               "pos": "TE",
               "nfl": "JAX",
-              "score": 3.446843254184401,
+              "score": 3.5195701511616537,
               "lo": 6,
               "hi": 13,
-              "reason": "needs TE · 123354 adds (48h)"
-            },
-            {
-              "player": "Justin Herbert",
-              "pos": "QB",
-              "nfl": "LAC",
-              "score": 3.4019999999999997,
-              "lo": 6,
-              "hi": 11,
-              "reason": "needs QB"
+              "reason": "needs TE · 113733 adds (48h)"
             }
           ]
         }
@@ -19959,15 +19959,11 @@
           "player": "Gunnar Helm",
           "pos": "TE",
           "nfl": "TEN",
-          "adds": 361886,
+          "adds": 323568,
           "by": [
             {
               "team": "Ethan",
               "hi": 21
-            },
-            {
-              "team": "Lance",
-              "hi": 10
             },
             {
               "team": "Zak",
@@ -19988,30 +19984,22 @@
           ]
         },
         {
-          "player": "Colston Loveland",
-          "pos": "TE",
-          "nfl": "CHI",
-          "adds": 39597,
+          "player": "Jared Verse",
+          "pos": "DL",
+          "nfl": "CLE",
+          "adds": 0,
           "by": [
             {
-              "team": "Ethan",
-              "hi": 19
-            },
-            {
-              "team": "Lance",
+              "team": "Jamie",
               "hi": 9
             },
             {
-              "team": "Zak",
-              "hi": 14
-            },
-            {
-              "team": "Jamie",
-              "hi": 10
+              "team": "Nathan",
+              "hi": 2
             },
             {
               "team": "Ben",
-              "hi": 13
+              "hi": 11
             }
           ]
         },
@@ -20019,7 +20007,7 @@
           "player": "Fernando Mendoza",
           "pos": "QB",
           "nfl": "LV",
-          "adds": 393712,
+          "adds": 330832,
           "by": [
             {
               "team": "Jamie",
@@ -20032,10 +20020,42 @@
           ]
         },
         {
+          "player": "Elic Ayomanor",
+          "pos": "WR",
+          "nfl": "TEN",
+          "adds": 258168,
+          "by": [
+            {
+              "team": "Lance",
+              "hi": 9
+            },
+            {
+              "team": "James",
+              "hi": 5
+            }
+          ]
+        },
+        {
+          "player": "Isaac TeSlaa",
+          "pos": "WR",
+          "nfl": "DET",
+          "adds": 201536,
+          "by": [
+            {
+              "team": "Lance",
+              "hi": 9
+            },
+            {
+              "team": "James",
+              "hi": 5
+            }
+          ]
+        },
+        {
           "player": "Brenton Strange",
           "pos": "TE",
           "nfl": "JAX",
-          "adds": 123354,
+          "adds": 113733,
           "by": [
             {
               "team": "Ethan",
@@ -20048,46 +20068,34 @@
           ]
         },
         {
-          "player": "Brandon Aubrey",
-          "pos": "K",
-          "nfl": "DAL",
-          "adds": 69132,
-          "by": [
-            {
-              "team": "James",
-              "hi": 5
-            },
-            {
-              "team": "Nathan",
-              "hi": 2
-            }
-          ]
-        },
-        {
-          "player": "Jared Verse",
-          "pos": "DL",
-          "nfl": "CLE",
-          "adds": 0,
+          "player": "Quentin Johnston",
+          "pos": "WR",
+          "nfl": "LAC",
+          "adds": 112651,
           "by": [
             {
               "team": "Lance",
-              "hi": 8
+              "hi": 9
             },
             {
               "team": "James",
-              "hi": 4
+              "hi": 5
             }
           ]
         },
         {
-          "player": "Jason Myers",
-          "pos": "K",
-          "nfl": "SEA",
-          "adds": 87675,
+          "player": "Colston Loveland",
+          "pos": "TE",
+          "nfl": "CHI",
+          "adds": 32898,
           "by": [
             {
-              "team": "James",
-              "hi": 5
+              "team": "Ethan",
+              "hi": 19
+            },
+            {
+              "team": "Zak",
+              "hi": 14
             }
           ]
         },
