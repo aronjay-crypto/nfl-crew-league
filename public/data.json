@@ -2490,13 +2490,13 @@
       },
       {
         "week": 16,
-        "highScore": ", ",
-        "lowScore": ", ",
-        "highPlayer": "",
-        "lowPlayer": "",
-        "waiver": "-",
-        "worstManager": "",
-        "bestManager": ""
+        "highScore": "Aron, 123",
+        "lowScore": "Lance, 71.14",
+        "highPlayer": "James, Josh Allen, 26.14",
+        "lowPlayer": "Aron, George Karlaftis, 1",
+        "waiver": "Aron, Fred Warner, 0",
+        "worstManager": "Lance, 71.14, 95.44",
+        "bestManager": "Zak, 92.86, 100.98"
       },
       {
         "week": 17,
@@ -3048,6 +3048,38 @@
         "redScore": 111.96,
         "blue": "James",
         "blueScore": 152.34
+      },
+      {
+        "week": 16,
+        "round": "Semi-Final",
+        "red": "James",
+        "redScore": 112.04,
+        "blue": "Zak",
+        "blueScore": 92.86
+      },
+      {
+        "week": 16,
+        "round": "Semi-Final",
+        "red": "Aron",
+        "redScore": 123,
+        "blue": "Nathan",
+        "blueScore": 96.7
+      },
+      {
+        "week": 16,
+        "round": "Losers Semi",
+        "red": "Ethan",
+        "redScore": 113.52,
+        "blue": "Jamie",
+        "blueScore": 84.06
+      },
+      {
+        "week": 16,
+        "round": "Losers Semi",
+        "red": "Lance",
+        "redScore": 71.14,
+        "blue": "Ben",
+        "blueScore": 97.38
       }
     ],
     "lineups": {
@@ -19471,13 +19503,1092 @@
             }
           ]
         }
+      },
+      "16": {
+        "Ethan": {
+          "points": 113.52,
+          "perfect": 127.92000000000002,
+          "starters": [
+            {
+              "slot": "QB",
+              "name": "Sam Darnold",
+              "pos": "QB",
+              "pts": 11.22,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "RB",
+              "name": "Ashton Jeanty",
+              "pos": "RB",
+              "pts": 19.7,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "RB",
+              "name": "Blake Corum",
+              "pos": "RB",
+              "pts": 12.5,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "WR",
+              "name": "Amon-Ra St. Brown",
+              "pos": "WR",
+              "pts": 11.4,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "WR",
+              "name": "Justin Jefferson",
+              "pos": "WR",
+              "pts": 5.9,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "TE",
+              "name": "Travis Kelce",
+              "pos": "TE",
+              "pts": 7,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "WRRB_FLEX",
+              "name": "Tetairoa McMillan",
+              "pos": "WR",
+              "pts": 12.7,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "K",
+              "name": "Matt Gay",
+              "pos": "K",
+              "pts": 10.7,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "DL",
+              "name": "Boye Mafe",
+              "pos": "DL",
+              "pts": 2.5,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "LB",
+              "name": "Jacob Rodriguez",
+              "pos": "LB",
+              "pts": 5.5,
+              "inj": null,
+              "snap": {
+                "pct": 46,
+                "avg": 99
+              }
+            },
+            {
+              "slot": "DB",
+              "name": "Jordan Battle",
+              "pos": "DB",
+              "pts": 14.4,
+              "inj": null,
+              "snap": null
+            }
+          ],
+          "bench": [
+            {
+              "name": "Caleb Douglas",
+              "pos": "WR",
+              "pts": 20
+            },
+            {
+              "name": "Tank Bigsby",
+              "pos": "RB",
+              "pts": 11.7
+            },
+            {
+              "name": "Kyren Williams",
+              "pos": "RB",
+              "pts": 4.6
+            },
+            {
+              "name": "Rachaad White",
+              "pos": "RB",
+              "pts": 2.2
+            },
+            {
+              "name": "Keon Coleman",
+              "pos": "WR",
+              "pts": 1.2
+            },
+            {
+              "name": "Tucker Kraft",
+              "pos": "TE",
+              "pts": 0
+            },
+            {
+              "name": "Bucky Irving",
+              "pos": "RB",
+              "pts": 0
+            }
+          ]
+        },
+        "Aron": {
+          "points": 123,
+          "perfect": 154.39999999999998,
+          "starters": [
+            {
+              "slot": "QB",
+              "name": "Caleb Williams",
+              "pos": "QB",
+              "pts": 6.4,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "RB",
+              "name": "Sean Tucker",
+              "pos": "RB",
+              "pts": 19.9,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "RB",
+              "name": "D'Andre Swift",
+              "pos": "RB",
+              "pts": 20,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "WR",
+              "name": "Jaxon Smith-Njigba",
+              "pos": "WR",
+              "pts": 19.2,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "WR",
+              "name": "Tee Higgins",
+              "pos": "WR",
+              "pts": 6.3,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "TE",
+              "name": "Isaiah Likely",
+              "pos": "TE",
+              "pts": 15.6,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "WRRB_FLEX",
+              "name": "Jonathan Taylor",
+              "pos": "RB",
+              "pts": 10.5,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "K",
+              "name": "Spencer Shrader",
+              "pos": "K",
+              "pts": 4.1,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "DL",
+              "name": "George Karlaftis",
+              "pos": "DL",
+              "pts": 1,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "LB",
+              "name": "Fred Warner",
+              "pos": "LB",
+              "pts": 14,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "DB",
+              "name": "Quentin Lake",
+              "pos": "DB",
+              "pts": 6,
+              "inj": null,
+              "snap": null
+            }
+          ],
+          "bench": [
+            {
+              "name": "Samaje Perine",
+              "pos": "RB",
+              "pts": 29.6
+            },
+            {
+              "name": "Braelon Allen",
+              "pos": "RB",
+              "pts": 20
+            },
+            {
+              "name": "Emeka Egbuka",
+              "pos": "WR",
+              "pts": 14.9
+            },
+            {
+              "name": "Denzel Boston",
+              "pos": "WR",
+              "pts": 13.9
+            },
+            {
+              "name": "Jared Goff",
+              "pos": "QB",
+              "pts": 10
+            },
+            {
+              "name": "Kyle Monangai",
+              "pos": "RB",
+              "pts": 6.3
+            },
+            {
+              "name": "Sione Vaki",
+              "pos": "RB",
+              "pts": 2.7
+            }
+          ]
+        },
+        "Lance": {
+          "points": 71.14,
+          "perfect": 95.44000000000001,
+          "starters": [
+            {
+              "slot": "QB",
+              "name": "Patrick Mahomes",
+              "pos": "QB",
+              "pts": 12.84,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "RB",
+              "name": "Zach Charbonnet",
+              "pos": "RB",
+              "pts": 0,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "RB",
+              "name": "Jahmyr Gibbs",
+              "pos": "RB",
+              "pts": 19.4,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "WR",
+              "name": "Jameson Williams",
+              "pos": "WR",
+              "pts": 10,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "WR",
+              "name": "Mike Evans",
+              "pos": "WR",
+              "pts": 0,
+              "inj": {
+                "status": "Out",
+                "injury": "Achilles"
+              },
+              "snap": null
+            },
+            {
+              "slot": "TE",
+              "name": "T.J. Hockenson",
+              "pos": "TE",
+              "pts": 2.4,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "WRRB_FLEX",
+              "name": "Nico Collins",
+              "pos": "WR",
+              "pts": 1.3,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "K",
+              "name": "Jake Bates",
+              "pos": "K",
+              "pts": 5.7,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "DL",
+              "name": "Jalen Redmond",
+              "pos": "DE",
+              "pts": 5,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "LB",
+              "name": "Sonny Styles",
+              "pos": "LB",
+              "pts": 8.5,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "DB",
+              "name": "Xavier McKinney",
+              "pos": "DB",
+              "pts": 6,
+              "inj": null,
+              "snap": null
+            }
+          ],
+          "bench": [
+            {
+              "name": "Emanuel Wilson",
+              "pos": "RB",
+              "pts": 12.9
+            },
+            {
+              "name": "Trevor Lawrence",
+              "pos": "QB",
+              "pts": 12.64
+            },
+            {
+              "name": "Jalen Coker",
+              "pos": "WR",
+              "pts": 9.8
+            },
+            {
+              "name": "Woody Marks",
+              "pos": "RB",
+              "pts": 7.9
+            },
+            {
+              "name": "Travis Etienne Jr.",
+              "pos": "RB",
+              "pts": 5.7
+            },
+            {
+              "name": "Raheim Sanders",
+              "pos": "RB",
+              "pts": 0.4
+            },
+            {
+              "name": "Drake London",
+              "pos": "WR",
+              "pts": 0
+            }
+          ]
+        },
+        "James": {
+          "points": 112.04,
+          "perfect": 122.14,
+          "starters": [
+            {
+              "slot": "QB",
+              "name": "Josh Allen",
+              "pos": "QB",
+              "pts": 26.14,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "RB",
+              "name": "Chuba Hubbard",
+              "pos": "RB",
+              "pts": 14.7,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "RB",
+              "name": "James Cook III",
+              "pos": "RB",
+              "pts": 9.6,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "WR",
+              "name": "Ja'Marr Chase",
+              "pos": "WR",
+              "pts": 9,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "WR",
+              "name": "Zay Flowers",
+              "pos": "WR",
+              "pts": 5.9,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "TE",
+              "name": "Harold Fannin Jr.",
+              "pos": "TE",
+              "pts": 5.9,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "WRRB_FLEX",
+              "name": "Kenneth Walker III",
+              "pos": "RB",
+              "pts": 14.1,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "K",
+              "name": "Ka'imi Fairbairn",
+              "pos": "K",
+              "pts": 6.2,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "DL",
+              "name": "David Bailey",
+              "pos": "LB",
+              "pts": 1,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "LB",
+              "name": "Nick Bolton",
+              "pos": "LB",
+              "pts": 12.5,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "DB",
+              "name": "Kyle Hamilton",
+              "pos": "DB",
+              "pts": 7,
+              "inj": null,
+              "snap": null
+            }
+          ],
+          "bench": [
+            {
+              "name": "Tyler Warren",
+              "pos": "TE",
+              "pts": 15.3
+            },
+            {
+              "name": "Rome Odunze",
+              "pos": "WR",
+              "pts": 7.6
+            },
+            {
+              "name": "Rhamondre Stevenson",
+              "pos": "RB",
+              "pts": 4.4
+            },
+            {
+              "name": "Emmett Johnson",
+              "pos": "RB",
+              "pts": 3.3
+            },
+            {
+              "name": "Brian Robinson Jr.",
+              "pos": "RB",
+              "pts": 3.2
+            },
+            {
+              "name": "Carnell Tate",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "name": "De'Zhaun Stribling",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "name": "Brock Purdy",
+              "pos": "QB",
+              "pts": -2.36
+            }
+          ]
+        },
+        "Zak": {
+          "points": 92.86,
+          "perfect": 100.97999999999999,
+          "starters": [
+            {
+              "slot": "QB",
+              "name": "C.J. Stroud",
+              "pos": "QB",
+              "pts": 14.06,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "RB",
+              "name": "Tony Pollard",
+              "pos": "RB",
+              "pts": 15.5,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "RB",
+              "name": "Christian McCaffrey",
+              "pos": "RB",
+              "pts": 4.7,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "WR",
+              "name": "George Pickens",
+              "pos": "WR",
+              "pts": 21.3,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "WR",
+              "name": "DJ Moore",
+              "pos": "WR",
+              "pts": 10,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "TE",
+              "name": "Sam LaPorta",
+              "pos": "TE",
+              "pts": 2.5,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "WRRB_FLEX",
+              "name": "KC Concepcion Jr.",
+              "pos": "WR",
+              "pts": 2.5,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "K",
+              "name": "Tyler Bass",
+              "pos": "K",
+              "pts": 5.3,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "DL",
+              "name": "Jeffery Simmons",
+              "pos": "DT",
+              "pts": 8.5,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "LB",
+              "name": "Foyesade Oluokun",
+              "pos": "LB",
+              "pts": 3,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "DB",
+              "name": "Budda Baker",
+              "pos": "DB",
+              "pts": 5.5,
+              "inj": null,
+              "snap": null
+            }
+          ],
+          "bench": [
+            {
+              "name": "Dak Prescott",
+              "pos": "QB",
+              "pts": 17.88
+            },
+            {
+              "name": "Tyler Allgeier",
+              "pos": "RB",
+              "pts": 13.5
+            },
+            {
+              "name": "Jordan Mason",
+              "pos": "RB",
+              "pts": 6.5
+            },
+            {
+              "name": "Jordan Addison",
+              "pos": "WR",
+              "pts": 3.2
+            },
+            {
+              "name": "Davante Adams",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "name": "Saquon Barkley",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "name": "Tank Dell",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "name": "Bijan Robinson",
+              "pos": "RB",
+              "pts": 0
+            }
+          ]
+        },
+        "Jamie": {
+          "points": 84.06,
+          "perfect": 99.16000000000001,
+          "starters": [
+            {
+              "slot": "QB",
+              "name": "Jordan Love",
+              "pos": "QB",
+              "pts": 13.2,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "RB",
+              "name": "Omarion Hampton",
+              "pos": "RB",
+              "pts": 8.8,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "RB",
+              "name": "Jonah Coleman",
+              "pos": "RB",
+              "pts": 5.2,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "WR",
+              "name": "Malik Nabers",
+              "pos": "WR",
+              "pts": 3.6,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "WR",
+              "name": "Christian Watson",
+              "pos": "WR",
+              "pts": 6.06,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "TE",
+              "name": "Brock Bowers",
+              "pos": "TE",
+              "pts": 10,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "WRRB_FLEX",
+              "name": "Ladd McConkey",
+              "pos": "WR",
+              "pts": 5.2,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "K",
+              "name": "Will Reichard",
+              "pos": "K",
+              "pts": 6.5,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "DL",
+              "name": "Myles Garrett",
+              "pos": "DE",
+              "pts": 2.5,
+              "inj": {
+                "status": "Questionable",
+                "injury": "Knee"
+              },
+              "snap": null
+            },
+            {
+              "slot": "LB",
+              "name": "Nakobe Dean",
+              "pos": "LB",
+              "pts": 17,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "DB",
+              "name": "Jessie Bates III",
+              "pos": "DB",
+              "pts": 6,
+              "inj": null,
+              "snap": null
+            }
+          ],
+          "bench": [
+            {
+              "name": "Jacory Croskey-Merritt",
+              "pos": "RB",
+              "pts": 21.2
+            },
+            {
+              "name": "Harrison Wallace III",
+              "pos": "WR",
+              "pts": 5
+            },
+            {
+              "name": "DeVonta Smith",
+              "pos": "WR",
+              "pts": 4.4
+            },
+            {
+              "name": "Jonathon Brooks",
+              "pos": "RB",
+              "pts": 2.5
+            },
+            {
+              "name": "Luther Burden III",
+              "pos": "WR",
+              "pts": 2.2
+            },
+            {
+              "name": "Josh Williams",
+              "pos": "RB",
+              "pts": 0.5
+            },
+            {
+              "name": "Chase Brown",
+              "pos": "RB",
+              "pts": 0
+            }
+          ]
+        },
+        "Nathan": {
+          "points": 96.7,
+          "perfect": 108.42,
+          "starters": [
+            {
+              "slot": "QB",
+              "name": "Cam Ward",
+              "pos": "QB",
+              "pts": 3.5,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "RB",
+              "name": "Javonte Williams",
+              "pos": "RB",
+              "pts": 4.9,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "RB",
+              "name": "Bhayshul Tuten",
+              "pos": "RB",
+              "pts": 11.5,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "WR",
+              "name": "Matthew Golden",
+              "pos": "WR",
+              "pts": 12.5,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "WR",
+              "name": "Chris Olave",
+              "pos": "WR",
+              "pts": 13.9,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "TE",
+              "name": "George Kittle",
+              "pos": "TE",
+              "pts": 2.7,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "WRRB_FLEX",
+              "name": "Parker Washington",
+              "pos": "WR",
+              "pts": 1.4,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "K",
+              "name": "Jason Sanders",
+              "pos": "K",
+              "pts": 10.8,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "DL",
+              "name": "Arvell Reese",
+              "pos": "LB",
+              "pts": 14,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "LB",
+              "name": "Blake Cashman",
+              "pos": "LB",
+              "pts": 14,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "DB",
+              "name": "Tykee Smith",
+              "pos": "DB",
+              "pts": 7.5,
+              "inj": null,
+              "snap": null
+            }
+          ],
+          "bench": [
+            {
+              "name": "Pat Bryant",
+              "pos": "WR",
+              "pts": 17.1
+            },
+            {
+              "name": "Jayden Daniels",
+              "pos": "QB",
+              "pts": 13.42
+            },
+            {
+              "name": "Jakobi Meyers",
+              "pos": "WR",
+              "pts": 11.6
+            },
+            {
+              "name": "Breece Hall",
+              "pos": "RB",
+              "pts": 5
+            },
+            {
+              "name": "Josh Downs",
+              "pos": "WR",
+              "pts": 4.2
+            },
+            {
+              "name": "Kaelon Black",
+              "pos": "RB",
+              "pts": 1
+            },
+            {
+              "name": "A.J. Brown",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "name": "Derrick Henry",
+              "pos": "RB",
+              "pts": -0.6
+            }
+          ]
+        },
+        "Ben": {
+          "points": 97.38,
+          "perfect": 122.88,
+          "starters": [
+            {
+              "slot": "QB",
+              "name": "Joe Burrow",
+              "pos": "QB",
+              "pts": 21.48,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "RB",
+              "name": "Jaylen Warren",
+              "pos": "RB",
+              "pts": 4.1,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "RB",
+              "name": "Josh Jacobs",
+              "pos": "RB",
+              "pts": 3.6,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "WR",
+              "name": "CeeDee Lamb",
+              "pos": "WR",
+              "pts": 7.2,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "WR",
+              "name": "Garrett Wilson",
+              "pos": "WR",
+              "pts": 19.6,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "TE",
+              "name": "Trey McBride",
+              "pos": "TE",
+              "pts": 5.2,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "WRRB_FLEX",
+              "name": "Cam Skattebo",
+              "pos": "RB",
+              "pts": 2.3,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "K",
+              "name": "Cam Little",
+              "pos": "K",
+              "pts": 18.9,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "DL",
+              "name": "Will Anderson Jr.",
+              "pos": "DL",
+              "pts": 6.5,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "LB",
+              "name": "Jordyn Brooks",
+              "pos": "LB",
+              "pts": 8.5,
+              "inj": null,
+              "snap": null
+            },
+            {
+              "slot": "DB",
+              "name": "Travis Hunter",
+              "pos": "DB",
+              "pts": 0,
+              "inj": null,
+              "snap": null
+            }
+          ],
+          "bench": [
+            {
+              "name": "Rashee Rice",
+              "pos": "WR",
+              "pts": 11.6
+            },
+            {
+              "name": "Ollie Gordon II",
+              "pos": "RB",
+              "pts": 10.8
+            },
+            {
+              "name": "Jeremiyah Love",
+              "pos": "RB",
+              "pts": 10.8
+            },
+            {
+              "name": "Aaron Jones Sr.",
+              "pos": "RB",
+              "pts": 9.5
+            },
+            {
+              "name": "DK Metcalf",
+              "pos": "WR",
+              "pts": 4.7
+            },
+            {
+              "name": "Quinshon Judkins",
+              "pos": "RB",
+              "pts": 4
+            },
+            {
+              "name": "Devaughn Vele",
+              "pos": "WR",
+              "pts": 1.6
+            },
+            {
+              "name": "Ryan Flournoy",
+              "pos": "WR",
+              "pts": 0
+            }
+          ]
+        }
       }
     },
     "injuryData": true,
     "snapData": true,
     "waiverIntel": {
-      "generated": "2026-12-29T03:24:28.371Z",
-      "week": 16,
+      "generated": "2026-12-29T11:56:20.250Z",
+      "week": 17,
       "teams": [
         {
           "name": "Ethan",
@@ -19488,7 +20599,7 @@
           "claims": 4,
           "needs": {
             "QB": 1.5,
-            "RB": 0.91,
+            "RB": 0.75,
             "WR": 0,
             "TE": 2.25,
             "K": 1.5,
@@ -19501,46 +20612,46 @@
               "player": "Gunnar Helm",
               "pos": "TE",
               "nfl": "TEN",
-              "score": 4.758854233078037,
-              "lo": 11,
-              "hi": 21,
-              "reason": "needs TE · 82698 adds (48h)"
-            },
-            {
-              "player": "Kyle Pitts Sr.",
-              "pos": "TE",
-              "nfl": "ATL",
-              "score": 4.493389328860954,
-              "lo": 11,
-              "hi": 21,
-              "reason": "needs TE · 25683 adds (48h)"
+              "score": 4.565879607115172,
+              "lo": 9,
+              "hi": 18,
+              "reason": "needs TE · 65296 adds (48h)"
             },
             {
               "player": "Brenton Strange",
               "pos": "TE",
               "nfl": "JAX",
-              "score": 4.410511041850924,
+              "score": 4.54349241004039,
+              "lo": 9,
+              "hi": 18,
+              "reason": "needs TE · 42669 adds (48h)"
+            },
+            {
+              "player": "Kyle Pitts Sr.",
+              "pos": "TE",
+              "nfl": "ATL",
+              "score": 4.502776626310636,
+              "lo": 9,
+              "hi": 18,
+              "reason": "needs TE · 24227 adds (48h)"
+            },
+            {
+              "player": "Cade Klubnik",
+              "pos": "QB",
+              "nfl": "NYJ",
+              "score": 4.4418771694341315,
               "lo": 11,
-              "hi": 21,
-              "reason": "needs TE · 38043 adds (48h)"
+              "hi": 22,
+              "reason": "needs QB · 270414 adds (48h)"
             },
             {
               "player": "Colston Loveland",
               "pos": "TE",
               "nfl": "CHI",
               "score": 4.30695,
-              "lo": 11,
-              "hi": 21,
+              "lo": 9,
+              "hi": 18,
               "reason": "needs TE"
-            },
-            {
-              "player": "Juwan Johnson",
-              "pos": "TE",
-              "nfl": "NO",
-              "score": 4.009315176605634,
-              "lo": 10,
-              "hi": 19,
-              "reason": "needs TE · 12798 adds (48h)"
             }
           ]
         },
@@ -19552,14 +20663,14 @@
           "maxBid": 28,
           "claims": 18,
           "needs": {
-            "QB": 0.5,
-            "RB": 1.11,
+            "QB": 0.89,
+            "RB": 0.75,
             "WR": 0,
             "TE": 1.5,
-            "K": 2.36,
-            "DL": 1.5,
+            "K": 2.33,
+            "DL": 1.67,
             "LB": 1.5,
-            "DB": 2.29
+            "DB": 1.83
           },
           "targets": []
         },
@@ -19571,10 +20682,10 @@
           "maxBid": 37,
           "claims": 17,
           "needs": {
-            "QB": 0.9,
+            "QB": 0.92,
             "RB": 0.75,
-            "WR": 2.82,
-            "TE": 1.55,
+            "WR": 2.91,
+            "TE": 1.92,
             "K": 1.5,
             "DL": 3,
             "LB": 1.5,
@@ -19585,46 +20696,46 @@
               "player": "Quentin Johnston",
               "pos": "WR",
               "nfl": "LAC",
-              "score": 5.579367898720054,
-              "lo": 5,
-              "hi": 10,
-              "reason": "needs WR · 73423 adds (48h)"
+              "score": 5.812363722770329,
+              "lo": 4,
+              "hi": 9,
+              "reason": "needs WR · 71295 adds (48h)"
             },
             {
               "player": "Jordyn Tyson",
               "pos": "WR",
               "nfl": "NO",
-              "score": 4.897771726937326,
-              "lo": 5,
-              "hi": 10,
-              "reason": "needs WR · 15992 adds (48h)"
-            },
-            {
-              "player": "Jaylen Waddle",
-              "pos": "WR",
-              "nfl": "DEN",
-              "score": 4.77910588235294,
+              "score": 5.25016236743647,
               "lo": 4,
               "hi": 9,
-              "reason": "needs WR"
-            },
-            {
-              "player": "Malachi Fields",
-              "pos": "WR",
-              "nfl": "NYG",
-              "score": 4.75479242282186,
-              "lo": 4,
-              "hi": 9,
-              "reason": "needs WR · 73765 adds (48h)"
+              "reason": "needs WR · 25192 adds (48h)"
             },
             {
               "player": "Marvin Harrison Jr.",
               "pos": "WR",
               "nfl": "HOU",
-              "score": 4.745466433029996,
+              "score": 5.082536797644275,
               "lo": 4,
               "hi": 9,
-              "reason": "needs WR · 12788 adds (48h)"
+              "reason": "needs WR · 21696 adds (48h)"
+            },
+            {
+              "player": "Khalil Shakir",
+              "pos": "WR",
+              "nfl": "BUF",
+              "score": 5.067384398241366,
+              "lo": 4,
+              "hi": 9,
+              "reason": "needs WR · 41427 adds (48h)"
+            },
+            {
+              "player": "Malachi Fields",
+              "pos": "WR",
+              "nfl": "NYG",
+              "score": 4.975923468214751,
+              "lo": 4,
+              "hi": 9,
+              "reason": "needs WR · 72200 adds (48h)"
             }
           ]
         },
@@ -19638,11 +20749,11 @@
           "needs": {
             "QB": 0,
             "RB": 0,
-            "WR": 2.25,
+            "WR": 2.41,
             "TE": 0,
             "K": 1.5,
             "DL": 3,
-            "LB": 0.38,
+            "LB": 0.5,
             "DB": 1.5
           },
           "targets": [
@@ -19650,46 +20761,46 @@
               "player": "Quentin Johnston",
               "pos": "WR",
               "nfl": "LAC",
-              "score": 4.9834944727235095,
+              "score": 5.3626621503610625,
               "lo": 2,
               "hi": 5,
-              "reason": "needs WR · 73423 adds (48h)"
+              "reason": "needs WR · 71295 adds (48h)"
             },
             {
               "player": "Jordyn Tyson",
               "pos": "WR",
               "nfl": "NO",
-              "score": 4.374692397583787,
+              "score": 4.843958216311044,
               "lo": 2,
               "hi": 5,
-              "reason": "needs WR · 15992 adds (48h)"
-            },
-            {
-              "player": "Jaylen Waddle",
-              "pos": "WR",
-              "nfl": "DEN",
-              "score": 4.2687,
-              "lo": 2,
-              "hi": 5,
-              "reason": "needs WR"
-            },
-            {
-              "player": "Malachi Fields",
-              "pos": "WR",
-              "nfl": "NYG",
-              "score": 4.246983204587795,
-              "lo": 2,
-              "hi": 5,
-              "reason": "needs WR · 73765 adds (48h)"
+              "reason": "needs WR · 25192 adds (48h)"
             },
             {
               "player": "Marvin Harrison Jr.",
               "pos": "WR",
               "nfl": "HOU",
-              "score": 4.238653225381531,
+              "score": 4.689301807759781,
               "lo": 2,
               "hi": 5,
-              "reason": "needs WR · 12788 adds (48h)"
+              "reason": "needs WR · 21696 adds (48h)"
+            },
+            {
+              "player": "Khalil Shakir",
+              "pos": "WR",
+              "nfl": "BUF",
+              "score": 4.675321746868753,
+              "lo": 2,
+              "hi": 5,
+              "reason": "needs WR · 41427 adds (48h)"
+            },
+            {
+              "player": "Malachi Fields",
+              "pos": "WR",
+              "nfl": "NYG",
+              "score": 4.590937133123904,
+              "lo": 2,
+              "hi": 5,
+              "reason": "needs WR · 72200 adds (48h)"
             }
           ]
         },
@@ -19701,60 +20812,60 @@
           "maxBid": 37,
           "claims": 8,
           "needs": {
-            "QB": 0.29,
+            "QB": 0,
             "RB": 1.5,
-            "WR": 1.84,
-            "TE": 2.93,
-            "K": 2.2,
+            "WR": 1.5,
+            "TE": 2.9,
+            "K": 2.48,
             "DL": 3,
-            "LB": 1.95,
-            "DB": 1.57
+            "LB": 2.47,
+            "DB": 2.28
           },
           "targets": [
             {
               "player": "Gunnar Helm",
               "pos": "TE",
               "nfl": "TEN",
-              "score": 5.358117358724901,
-              "lo": 8,
-              "hi": 15,
-              "reason": "needs TE · 82698 adds (48h)"
-            },
-            {
-              "player": "Kyle Pitts Sr.",
-              "pos": "TE",
-              "nfl": "ATL",
-              "score": 5.059223540643445,
-              "lo": 8,
-              "hi": 15,
-              "reason": "needs TE · 25683 adds (48h)"
+              "score": 5.0930944637101705,
+              "lo": 7,
+              "hi": 14,
+              "reason": "needs TE · 65296 adds (48h)"
             },
             {
               "player": "Brenton Strange",
               "pos": "TE",
               "nfl": "JAX",
-              "score": 4.965908728602523,
-              "lo": 8,
-              "hi": 15,
-              "reason": "needs TE · 38043 adds (48h)"
+              "score": 5.0681222525940735,
+              "lo": 7,
+              "hi": 14,
+              "reason": "needs TE · 42669 adds (48h)"
+            },
+            {
+              "player": "Kyle Pitts Sr.",
+              "pos": "TE",
+              "nfl": "ATL",
+              "score": 5.022705082071995,
+              "lo": 6,
+              "hi": 13,
+              "reason": "needs TE · 24227 adds (48h)"
             },
             {
               "player": "Colston Loveland",
               "pos": "TE",
               "nfl": "CHI",
-              "score": 4.849306666666667,
-              "lo": 7,
-              "hi": 14,
+              "score": 4.804266666666667,
+              "lo": 6,
+              "hi": 13,
               "reason": "needs TE"
             },
             {
-              "player": "Juwan Johnson",
-              "pos": "TE",
+              "player": "Audric Estime",
+              "pos": "RB",
               "nfl": "NO",
-              "score": 4.514191902548566,
-              "lo": 7,
-              "hi": 14,
-              "reason": "needs TE · 12798 adds (48h)"
+              "score": 4.725029022683694,
+              "lo": 8,
+              "hi": 15,
+              "reason": "needs RB · 182559 adds (48h)"
             }
           ]
         },
@@ -19767,59 +20878,59 @@
           "claims": 8,
           "needs": {
             "QB": 1.5,
-            "RB": 1.23,
-            "WR": 0.22,
-            "TE": 1.83,
-            "K": 1.5,
+            "RB": 1.35,
+            "WR": 0.58,
+            "TE": 1.5,
+            "K": 1.86,
             "DL": 3,
             "LB": 1.5,
-            "DB": 1.66
+            "DB": 2.23
           },
           "targets": [
             {
-              "player": "Jared Verse",
-              "pos": "DL",
-              "nfl": "CLE",
-              "score": 4.18,
-              "lo": 5,
-              "hi": 10,
-              "reason": "needs DL"
+              "player": "Audric Estime",
+              "pos": "RB",
+              "nfl": "NO",
+              "score": 4.787200457192689,
+              "lo": 6,
+              "hi": 11,
+              "reason": "needs RB · 182559 adds (48h)"
             },
             {
               "player": "Cade Klubnik",
               "pos": "QB",
               "nfl": "NYJ",
-              "score": 3.6665272793135246,
+              "score": 4.688648123291584,
               "lo": 6,
               "hi": 11,
-              "reason": "needs QB · 208431 adds (48h)"
+              "reason": "needs QB · 270414 adds (48h)"
             },
             {
-              "player": "Gunnar Helm",
-              "pos": "TE",
-              "nfl": "TEN",
-              "score": 3.533371509004347,
-              "lo": 6,
-              "hi": 11,
-              "reason": "needs TE · 82698 adds (48h)"
+              "player": "Jared Verse",
+              "pos": "DL",
+              "nfl": "CLE",
+              "score": 4.18,
+              "lo": 4,
+              "hi": 9,
+              "reason": "needs DL"
+            },
+            {
+              "player": "Justice Hill",
+              "pos": "RB",
+              "nfl": "BAL",
+              "score": 4.011920666996451,
+              "lo": 5,
+              "hi": 10,
+              "reason": "needs RB · 137133 adds (48h)"
             },
             {
               "player": "Fernando Mendoza",
               "pos": "QB",
               "nfl": "LV",
-              "score": 3.4047550930543276,
-              "lo": 6,
-              "hi": 11,
-              "reason": "needs QB · 49752 adds (48h)"
-            },
-            {
-              "player": "Kyle Pitts Sr.",
-              "pos": "TE",
-              "nfl": "ATL",
-              "score": 3.3362681552849964,
-              "lo": 6,
-              "hi": 11,
-              "reason": "needs TE · 25683 adds (48h)"
+              "score": 3.678096911590715,
+              "lo": 5,
+              "hi": 10,
+              "reason": "needs QB · 66792 adds (48h)"
             }
           ]
         },
@@ -19831,14 +20942,14 @@
           "maxBid": 12,
           "claims": 18,
           "needs": {
-            "QB": 0.54,
-            "RB": 0.53,
+            "QB": 0.47,
+            "RB": 0.45,
             "WR": 0.75,
-            "TE": 1.5,
-            "K": 1.67,
+            "TE": 1.64,
+            "K": 1.85,
             "DL": 3,
             "LB": 0,
-            "DB": 2.29
+            "DB": 2.23
           },
           "targets": [
             {
@@ -19851,10 +20962,19 @@
               "reason": "needs DL"
             },
             {
+              "player": "Brandon Aubrey",
+              "pos": "K",
+              "nfl": "DAL",
+              "score": 3.469190556923045,
+              "lo": 1,
+              "hi": 2,
+              "reason": "needs K · 15505 adds (48h)"
+            },
+            {
               "player": "Caleb Downs",
               "pos": "DB",
               "nfl": "DAL",
-              "score": 3.456786666666667,
+              "score": 3.3767066666666667,
               "lo": 1,
               "hi": 2,
               "reason": "needs DB"
@@ -19863,28 +20983,19 @@
               "player": "Gunnar Helm",
               "pos": "TE",
               "nfl": "TEN",
-              "score": 2.9859477540881807,
-              "lo": 1,
-              "hi": 4,
-              "reason": "needs TE · 82698 adds (48h)"
-            },
-            {
-              "player": "Brandon Aubrey",
-              "pos": "K",
-              "nfl": "DAL",
-              "score": 2.9710518518518523,
+              "score": 3.087688518624291,
               "lo": 1,
               "hi": 2,
-              "reason": "needs K"
+              "reason": "needs TE · 65296 adds (48h)"
             },
             {
-              "player": "Kyle Pitts Sr.",
+              "player": "Brenton Strange",
               "pos": "TE",
-              "nfl": "ATL",
-              "score": 2.8193815396774617,
+              "nfl": "JAX",
+              "score": 3.072549115635157,
               "lo": 1,
-              "hi": 4,
-              "reason": "needs TE · 25683 adds (48h)"
+              "hi": 2,
+              "reason": "needs TE · 42669 adds (48h)"
             }
           ]
         },
@@ -19896,13 +21007,13 @@
           "maxBid": 15,
           "claims": 10,
           "needs": {
-            "QB": 1.95,
-            "RB": 0.32,
-            "WR": 0.59,
-            "TE": 1.94,
-            "K": 1.64,
-            "DL": 2.51,
-            "LB": 1.51,
+            "QB": 1.57,
+            "RB": 0.67,
+            "WR": 0.4,
+            "TE": 2.29,
+            "K": 1.5,
+            "DL": 1.89,
+            "LB": 1.63,
             "DB": 3.75
           },
           "targets": [
@@ -19911,45 +21022,45 @@
               "pos": "DB",
               "nfl": "DAL",
               "score": 4.9896,
-              "lo": 6,
-              "hi": 11,
+              "lo": 5,
+              "hi": 10,
               "reason": "needs DB"
-            },
-            {
-              "player": "Cade Klubnik",
-              "pos": "QB",
-              "nfl": "NYJ",
-              "score": 3.8595023992773942,
-              "lo": 7,
-              "hi": 14,
-              "reason": "needs QB · 208431 adds (48h)"
             },
             {
               "player": "Gunnar Helm",
               "pos": "TE",
               "nfl": "TEN",
-              "score": 3.715846093976402,
-              "lo": 7,
-              "hi": 14,
-              "reason": "needs TE · 82698 adds (48h)"
-            },
-            {
-              "player": "Fernando Mendoza",
-              "pos": "QB",
-              "nfl": "LV",
-              "score": 3.583952729530871,
-              "lo": 6,
-              "hi": 13,
-              "reason": "needs QB · 49752 adds (48h)"
-            },
-            {
-              "player": "Jared Verse",
-              "pos": "DL",
-              "nfl": "CLE",
-              "score": 3.559333333333333,
+              "score": 4.1222233315654195,
               "lo": 6,
               "hi": 11,
-              "reason": "needs DL"
+              "reason": "needs TE · 65296 adds (48h)"
+            },
+            {
+              "player": "Brenton Strange",
+              "pos": "TE",
+              "nfl": "JAX",
+              "score": 4.102011448193328,
+              "lo": 6,
+              "hi": 11,
+              "reason": "needs TE · 42669 adds (48h)"
+            },
+            {
+              "player": "Cade Klubnik",
+              "pos": "QB",
+              "nfl": "NYJ",
+              "score": 4.10188163300831,
+              "lo": 7,
+              "hi": 14,
+              "reason": "needs QB · 270414 adds (48h)"
+            },
+            {
+              "player": "Kyle Pitts Sr.",
+              "pos": "TE",
+              "nfl": "ATL",
+              "score": 4.065251925802021,
+              "lo": 6,
+              "hi": 11,
+              "reason": "needs TE · 24227 adds (48h)"
             }
           ]
         }
@@ -19959,59 +21070,19 @@
           "player": "Gunnar Helm",
           "pos": "TE",
           "nfl": "TEN",
-          "adds": 82698,
+          "adds": 65296,
           "by": [
             {
               "team": "Ethan",
-              "hi": 21
+              "hi": 18
             },
             {
               "team": "Zak",
-              "hi": 15
-            },
-            {
-              "team": "Jamie",
-              "hi": 11
-            },
-            {
-              "team": "Nathan",
-              "hi": 4
+              "hi": 14
             },
             {
               "team": "Ben",
-              "hi": 14
-            }
-          ]
-        },
-        {
-          "player": "Cade Klubnik",
-          "pos": "QB",
-          "nfl": "NYJ",
-          "adds": 208431,
-          "by": [
-            {
-              "team": "Jamie",
               "hi": 11
-            },
-            {
-              "team": "Ben",
-              "hi": 14
-            }
-          ]
-        },
-        {
-          "player": "Quentin Johnston",
-          "pos": "WR",
-          "nfl": "LAC",
-          "adds": 73423,
-          "by": [
-            {
-              "team": "Lance",
-              "hi": 10
-            },
-            {
-              "team": "James",
-              "hi": 5
             }
           ]
         },
@@ -20019,43 +21090,31 @@
           "player": "Brenton Strange",
           "pos": "TE",
           "nfl": "JAX",
-          "adds": 38043,
+          "adds": 42669,
           "by": [
             {
               "team": "Ethan",
-              "hi": 21
+              "hi": 18
             },
             {
               "team": "Zak",
-              "hi": 15
+              "hi": 14
+            },
+            {
+              "team": "Ben",
+              "hi": 11
             }
           ]
         },
         {
-          "player": "Kyle Pitts Sr.",
-          "pos": "TE",
-          "nfl": "ATL",
-          "adds": 25683,
-          "by": [
-            {
-              "team": "Ethan",
-              "hi": 21
-            },
-            {
-              "team": "Zak",
-              "hi": 15
-            }
-          ]
-        },
-        {
-          "player": "Jordyn Tyson",
+          "player": "Quentin Johnston",
           "pos": "WR",
-          "nfl": "NO",
-          "adds": 15992,
+          "nfl": "LAC",
+          "adds": 71295,
           "by": [
             {
               "team": "Lance",
-              "hi": 10
+              "hi": 9
             },
             {
               "team": "James",
@@ -20064,10 +21123,42 @@
           ]
         },
         {
-          "player": "Jaylen Waddle",
+          "player": "Jordyn Tyson",
           "pos": "WR",
-          "nfl": "DEN",
-          "adds": 0,
+          "nfl": "NO",
+          "adds": 25192,
+          "by": [
+            {
+              "team": "Lance",
+              "hi": 9
+            },
+            {
+              "team": "James",
+              "hi": 5
+            }
+          ]
+        },
+        {
+          "player": "Kyle Pitts Sr.",
+          "pos": "TE",
+          "nfl": "ATL",
+          "adds": 24227,
+          "by": [
+            {
+              "team": "Ethan",
+              "hi": 18
+            },
+            {
+              "team": "Zak",
+              "hi": 13
+            }
+          ]
+        },
+        {
+          "player": "Marvin Harrison Jr.",
+          "pos": "WR",
+          "nfl": "HOU",
+          "adds": 21696,
           "by": [
             {
               "team": "Lance",
@@ -20087,7 +21178,7 @@
           "by": [
             {
               "team": "Jamie",
-              "hi": 10
+              "hi": 9
             },
             {
               "team": "Nathan",
@@ -20107,6 +21198,30 @@
             },
             {
               "team": "Ben",
+              "hi": 10
+            }
+          ]
+        },
+        {
+          "player": "Cade Klubnik",
+          "pos": "QB",
+          "nfl": "NYJ",
+          "adds": 270414,
+          "by": [
+            {
+              "team": "Jamie",
+              "hi": 11
+            }
+          ]
+        },
+        {
+          "player": "Audric Estime",
+          "pos": "RB",
+          "nfl": "NO",
+          "adds": 182559,
+          "by": [
+            {
+              "team": "Jamie",
               "hi": 11
             }
           ]
