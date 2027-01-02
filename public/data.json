@@ -20587,7 +20587,7 @@
     "injuryData": true,
     "snapData": true,
     "waiverIntel": {
-      "generated": "2027-01-01T23:08:40.791Z",
+      "generated": "2027-01-02T04:31:50.462Z",
       "week": 17,
       "teams": [
         {
@@ -20612,10 +20612,10 @@
               "player": "Colston Loveland",
               "pos": "TE",
               "nfl": "CHI",
-              "score": 4.398029014091282,
+              "score": 4.379431611226397,
               "lo": 11,
               "hi": 22,
-              "reason": "needs TE · 20901 adds (48h)"
+              "reason": "needs TE · 17421 adds (48h)"
             },
             {
               "player": "Tyler Warren",
@@ -20639,10 +20639,10 @@
               "player": "Brenton Strange",
               "pos": "TE",
               "nfl": "JAX",
-              "score": 4.064734854656756,
+              "score": 4.016937393930678,
               "lo": 11,
               "hi": 21,
-              "reason": "needs TE · 62037 adds (48h)"
+              "reason": "needs TE · 53487 adds (48h)"
             },
             {
               "player": "Oronde Gadsden",
@@ -20705,10 +20705,10 @@
               "player": "Colston Loveland",
               "pos": "TE",
               "nfl": "CHI",
-              "score": 3.5035432976536476,
+              "score": 3.4887282962172605,
               "lo": 5,
               "hi": 10,
-              "reason": "needs TE · 20901 adds (48h)"
+              "reason": "needs TE · 17421 adds (48h)"
             },
             {
               "player": "Tyler Warren",
@@ -20732,10 +20732,10 @@
               "player": "Brenton Strange",
               "pos": "TE",
               "nfl": "JAX",
-              "score": 3.2380356089384077,
+              "score": 3.1999593541808395,
               "lo": 5,
               "hi": 10,
-              "reason": "needs TE · 62037 adds (48h)"
+              "reason": "needs TE · 53487 adds (48h)"
             }
           ]
         },
@@ -20761,10 +20761,10 @@
               "player": "Jordyn Tyson",
               "pos": "WR",
               "nfl": "NO",
-              "score": 4.558700752007615,
+              "score": 4.538814297655206,
               "lo": 2,
               "hi": 5,
-              "reason": "needs WR · 39896 adds (48h)"
+              "reason": "needs WR · 37288 adds (48h)"
             },
             {
               "player": "Jaylen Waddle",
@@ -20779,10 +20779,10 @@
               "player": "Marvin Harrison Jr.",
               "pos": "WR",
               "nfl": "HOU",
-              "score": 4.378501984728959,
+              "score": 4.364453341064314,
               "lo": 2,
               "hi": 5,
-              "reason": "needs WR · 20296 adds (48h)"
+              "reason": "needs WR · 18080 adds (48h)"
             },
             {
               "player": "Courtland Sutton",
@@ -20826,10 +20826,10 @@
               "player": "Colston Loveland",
               "pos": "TE",
               "nfl": "CHI",
-              "score": 4.905862429661735,
+              "score": 4.885117614265611,
               "lo": 8,
               "hi": 15,
-              "reason": "needs TE · 20901 adds (48h)"
+              "reason": "needs TE · 17421 adds (48h)"
             },
             {
               "player": "Tyler Warren",
@@ -20853,10 +20853,10 @@
               "player": "Brenton Strange",
               "pos": "TE",
               "nfl": "JAX",
-              "score": 4.5340833237129825,
+              "score": 4.480766766214611,
               "lo": 8,
               "hi": 15,
-              "reason": "needs TE · 62037 adds (48h)"
+              "reason": "needs TE · 53487 adds (48h)"
             },
             {
               "player": "Oronde Gadsden",
@@ -20906,15 +20906,6 @@
               "reason": "needs QB"
             },
             {
-              "player": "Fernando Mendoza",
-              "pos": "QB",
-              "nfl": "LV",
-              "score": 3.191608528693962,
-              "lo": 6,
-              "hi": 11,
-              "reason": "needs QB · 119256 adds (48h)"
-            },
-            {
               "player": "Bo Nix",
               "pos": "QB",
               "nfl": "DEN",
@@ -20922,6 +20913,15 @@
               "lo": 6,
               "hi": 11,
               "reason": "needs QB"
+            },
+            {
+              "player": "Fernando Mendoza",
+              "pos": "QB",
+              "nfl": "LV",
+              "score": 3.1209271263114773,
+              "lo": 6,
+              "hi": 11,
+              "reason": "needs QB · 102104 adds (48h)"
             },
             {
               "player": "Caleb Downs",
@@ -20974,10 +20974,10 @@
               "player": "Jason Myers",
               "pos": "K",
               "nfl": "SEA",
-              "score": 3.261704526590612,
+              "score": 3.227528711137682,
               "lo": 1,
               "hi": 4,
-              "reason": "needs K · 63220 adds (48h)"
+              "reason": "needs K · 56350 adds (48h)"
             },
             {
               "player": "Cameron Dicker",
@@ -20992,10 +20992,10 @@
               "player": "Colston Loveland",
               "pos": "TE",
               "nfl": "CHI",
-              "score": 2.974179097982427,
+              "score": 2.961602553648527,
               "lo": 1,
               "hi": 4,
-              "reason": "needs TE · 20901 adds (48h)"
+              "reason": "needs TE · 17421 adds (48h)"
             }
           ]
         },
@@ -21021,10 +21021,10 @@
               "player": "Colston Loveland",
               "pos": "TE",
               "nfl": "CHI",
-              "score": 3.9706824040074666,
+              "score": 3.9538920690462294,
               "lo": 7,
               "hi": 14,
-              "reason": "needs TE · 20901 adds (48h)"
+              "reason": "needs TE · 17421 adds (48h)"
             },
             {
               "player": "Tyler Warren",
@@ -21048,10 +21048,10 @@
               "player": "Brenton Strange",
               "pos": "TE",
               "nfl": "JAX",
-              "score": 3.6697736901301954,
+              "score": 3.626620601404951,
               "lo": 6,
               "hi": 13,
-              "reason": "needs TE · 62037 adds (48h)"
+              "reason": "needs TE · 53487 adds (48h)"
             },
             {
               "player": "Oronde Gadsden",
@@ -21070,7 +21070,7 @@
           "player": "Colston Loveland",
           "pos": "TE",
           "nfl": "CHI",
-          "adds": 20901,
+          "adds": 17421,
           "by": [
             {
               "team": "Ethan",
@@ -21155,22 +21155,10 @@
           ]
         },
         {
-          "player": "Fernando Mendoza",
-          "pos": "QB",
-          "nfl": "LV",
-          "adds": 119256,
-          "by": [
-            {
-              "team": "Jamie",
-              "hi": 11
-            }
-          ]
-        },
-        {
           "player": "Jason Myers",
           "pos": "K",
           "nfl": "SEA",
-          "adds": 63220,
+          "adds": 56350,
           "by": [
             {
               "team": "Nathan",
@@ -21182,7 +21170,7 @@
           "player": "Jordyn Tyson",
           "pos": "WR",
           "nfl": "NO",
-          "adds": 39896,
+          "adds": 37288,
           "by": [
             {
               "team": "James",
@@ -21194,7 +21182,7 @@
           "player": "Marvin Harrison Jr.",
           "pos": "WR",
           "nfl": "HOU",
-          "adds": 20296,
+          "adds": 18080,
           "by": [
             {
               "team": "James",
@@ -21223,6 +21211,18 @@
             {
               "team": "James",
               "hi": 5
+            }
+          ]
+        },
+        {
+          "player": "Bo Nix",
+          "pos": "QB",
+          "nfl": "DEN",
+          "adds": 0,
+          "by": [
+            {
+              "team": "Jamie",
+              "hi": 11
             }
           ]
         }
